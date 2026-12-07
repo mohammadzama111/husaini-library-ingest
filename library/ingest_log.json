@@ -133,5 +133,32 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "urdu-imamia-jantri-2025-by-iftekhar-book-depot",
+  "title": "امامیہ جنتری ۲۰۲۵",
+  "creator": null,
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "samsam-e-hanafia-bajawab-saif-e-ali",
+  "title": "Samsam E Hanafia Bajawab Saif E Ali ،صمصام حنفیہ بجواب سیف علی شیعہ رافضی",
+  "creator": "علامہ میر محمد الدین گجراتی،, allama meer muhammad uddin gujrati",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "islam-aur-hindustan-main-friqa-wariyat-ki-ibtida",
+  "title": "Islam Aur Hindustan Main Friqa Wariyat Ki Ibtida ,،اسلام اور ہندوستان میں فرقہ واریت کی ابتدا",
+  "creator": "علامہ مفتی محمد انس رضا قادری,mufti muhammad anas raza qadri",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]

@@ -1,0 +1,30 @@
+{
+ "time": "2026-12-07 16:28 UTC",
+ "jobs": {
+  "backup": {
+   "ok": true,
+   "summary": "backup: saved 509 books (previous 0); public columns only, no emails",
+   "error": ""
+  },
+  "health": {
+   "ok": true,
+   "summary": "health: both sites up and identical, database ok (509 books)",
+   "error": ""
+  },
+  "library": {
+   "ok": true,
+   "summary": "stats {'PUBLISH': 9, 'REVIEW': 10, 'SKIP': 3, 'DUP': 14} published 0 review_queue 67",
+   "error": ""
+  },
+  "summary": {
+   "ok": true,
+   "summary": "summary: library 509 books, 38 added in last 24h, 67 waiting in review queue",
+   "error": ""
+  },
+  "youtube": {
+   "ok": true,
+   "summary": "off",
+   "error": ""
+  }
+ }
+}

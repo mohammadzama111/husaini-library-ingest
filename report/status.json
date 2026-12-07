@@ -1,0 +1,22 @@
+{
+ "last_run_utc": "2026-12-07 16:28 UTC",
+ "all_ok": true,
+ "jobs": {
+  "backup": "ok",
+  "health": "ok",
+  "library": "ok",
+  "summary": "ok",
+  "youtube": "ok"
+ },
+ "registry": {
+  "library_ingest": true,
+  "youtube": false,
+  "instagram": false,
+  "facebook_page": false,
+  "telegram_channel": false,
+  "x_twitter": false,
+  "health_check": true,
+  "backup": true,
+  "daily_summary": true
+ }
+}
