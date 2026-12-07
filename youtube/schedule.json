@@ -1,0 +1,17 @@
+{
+  "_note": "Slots 12:00 + 21:00 IST: user said 'Kardo' to the plan listing 12 PM/9 PM (Dec 7 20:50). OAuth OK in principle, only when he is present via vault/approval link; main says when.",
+  "channel": "@ahkamseekho",
+  "timezone": "Asia/Kolkata",
+  "max_uploads_per_day": 2,
+  "daily_slots": [
+    "12:00",
+    "21:00"
+  ],
+  "slots_confirmed": true,
+  "privacy_default": "public",
+  "require_user_approval": true,
+  "stop_on_challenge": true,
+  "title_variants_per_video": 2,
+  "max_title_swaps_per_video": 1,
+  "comment_replies": "drafts_only"
+}
