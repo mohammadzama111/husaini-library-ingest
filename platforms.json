@@ -1,11 +1,55 @@
 {
-  "_note": "Plug-in job slots. Every job is OFF until main says go. Global rules: max 1-2 posts/day per account, no bulk follow/like/comment, one account per session, stop on any challenge, approve-before-post, no cloud-browser logins without user approval.",
-  "jobs": {
-    "library_ingest": {"enabled": true,  "login": false, "owner": "library agent"},
-    "youtube":        {"enabled": false, "login": "OAuth (user present)", "method": "YouTube Data API", "max_posts_day": 2},
-    "instagram":      {"enabled": false, "login": "HELD until recovery Dec 10 + user approval", "method": "Meta official Graph API (Instagram Content Publishing) needs a Business/Creator account linked to a Facebook Page; else manual-approved uploads by hand", "max_posts_day": 2},
-    "facebook_page":  {"enabled": false, "login": "later", "method": "Graph API", "max_posts_day": 2},
-    "telegram_channel": {"enabled": false, "login": "bot token via vault", "method": "Bot API (official, a bot posting to his own channel; safer than user-account automation)", "max_posts_day": 2},
-    "x_twitter":      {"enabled": false, "login": "later", "method": "official API (free tier is tiny, check limits)", "max_posts_day": 2}
+ "_note": "Plug-in job slots. Every job is OFF until main says go. Global rules: max 1-2 posts/day per account, no bulk follow/like/comment, one account per session, stop on any challenge, approve-before-post, no cloud-browser logins without user approval.",
+ "jobs": {
+  "library_ingest": {
+   "enabled": true,
+   "login": false,
+   "owner": "library agent"
+  },
+  "youtube": {
+   "enabled": false,
+   "login": "OAuth (user present)",
+   "method": "YouTube Data API",
+   "max_posts_day": 2
+  },
+  "instagram": {
+   "enabled": false,
+   "login": "HELD until recovery Dec 10 + user approval",
+   "method": "Meta official Graph API (Instagram Content Publishing) needs a Business/Creator account linked to a Facebook Page; else manual-approved uploads by hand",
+   "max_posts_day": 2
+  },
+  "facebook_page": {
+   "enabled": false,
+   "login": "later",
+   "method": "Graph API",
+   "max_posts_day": 2
+  },
+  "telegram_channel": {
+   "enabled": false,
+   "login": "bot token via vault",
+   "method": "Bot API (official, a bot posting to his own channel; safer than user-account automation)",
+   "max_posts_day": 2
+  },
+  "x_twitter": {
+   "enabled": false,
+   "login": "later",
+   "method": "official API (free tier is tiny, check limits)",
+   "max_posts_day": 2
+  },
+  "health_check": {
+   "enabled": true,
+   "login": false,
+   "owner": "health (read-only, public data)"
+  },
+  "backup": {
+   "enabled": true,
+   "login": false,
+   "owner": "backup (read-only, public data)"
+  },
+  "daily_summary": {
+   "enabled": true,
+   "login": false,
+   "owner": "summary (read-only, public data)"
   }
+ }
 }
