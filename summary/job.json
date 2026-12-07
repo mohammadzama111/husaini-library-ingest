@@ -1,0 +1,1 @@
+{"name": "summary", "registry_key": "daily_summary", "cmd": ["python3", "-u", "summary.py"], "timeout": 300}
