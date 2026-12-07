@@ -1,0 +1,2 @@
+# Husaini Library daily ingest
+Free. Runs once a day in GitHub Actions. Sources: Internet Archive (public). Only classical allow-list titles are published (max 5/day); unknown or possibly modern/living authors go to review_queue.json and are never published automatically. Duplicates are checked against the books table. Secrets (HF_TOKEN, INGEST_KEY) live only in GitHub Actions secrets. DRY_RUN=1 prints what it would do.
