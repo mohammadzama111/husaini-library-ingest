@@ -20,7 +20,7 @@ ALLOW = [  # regex, classical authors / works only; everything else goes to revi
  r'usool? ?e? ?kaa?fi', r'\bal-?kaa?fi\b', 'اصول کافی', 'فروع الکافی', r'\bmajlisi\b', 'مجلسی', r'bihar ?(ul|al|-ul)? ?anwar', 'بحار الانوار',
  r'ibn ?e? ?shahr', 'شہر آشوب', 'شهر آشوب', r'sahifa(h)? ?e? ?(sajj?ad|kamila)', 'صحیفہ سجادیہ', 'صحیفه سجادیه', r'nahj(ul|-ul| ul| al|-al)? ?e? ?balagh', 'نہج البلاغہ', 'نهج البلاغه',
  r'maqtal e? ?(abi ?mikhnaf|mufid|mufeed|khwarizmi|khawarzmi|darbandi|sadooq|saduq)', 'مقتل ابی مخنف', 'مقتل خوارزمی', 'مقتل دربندی', r'ziyarat e (ashura|jamia|waris)', r'mafatih', 'مفاتیح الجنان', r'tabrasi', 'طبرسی', 'احتجاج', r'ihtijaj', r'\buyun\b', 'عیون اخبار',
- r'\bkhisal\b', 'الخصال', r'\btusi\b', 'طوسی', r'\bilal ?(ul|al|-ush)?', 'علل الشرائع', r'\bamali\b', 'امالی', 'مناقب', r'manaqib e? ?(ale|aal)',
+ r'\bkhisal\b', 'الخصال', r'\btusi\b', 'طوسی', r'\bilal[- ]?(ul|ush|al)[- ]?shara', 'علل الشرائع', r'\bamali\b', 'امالی', 'مناقب', r'manaqib e? ?(ale|aal)',
 ]
 DENY = [  # skip: sunni, occult, school/modern, polemics, unclear
  'sunni','سنی','deobandi','دیوبند','barelvi','wahabi','salafi','hanafi','bukhari','muslim sharif','tirmidhi','abu dawood','ibn kathir','ibn taymiyyah',
@@ -30,7 +30,7 @@ DENY = [  # skip: sunni, occult, school/modern, polemics, unclear
  'christian','bible','hindu','qadiani','ahmadi','hayat ul haiwan','حیات الحیوان',
 ]
 LIVING_HINT = ['makarem','makarim','sistani','khamenei','khamenai','subhani','misbah','qaraati','qiraati','javadi amoli','shirazi',
- 'gharavi','alamili','gharawi','khomeini','khumaini','muzaffar','shiabookspdf','sayyid hasan','najafi','نجفی']  # modern/living -> review, never auto
+ 'ڈاکٹر','dr.','dr ','doctor','حج','hajj','umrah','عمرہ','professor','پروفیسر','gharavi','alamili','gharawi','khomeini','khumaini','muzaffar','shiabookspdf','sayyid hasan','najafi','نجفی']  # modern/living -> review, never auto
 
 def norm(t):
     t = t.lower()
