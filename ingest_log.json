@@ -43,5 +43,104 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "4-3_20230725",
+  "title": "احتجاج طبرسی ـ جلد 4-3",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "احتجاج طبرسی  ـ جلد 4-3.pdf",
+  "size": 14019060,
+  "action": "published"
+ },
+ {
+  "id": "3_20230725_20230725_1024",
+  "title": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 3",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 3.pdf",
+  "size": 19682927,
+  "action": "published"
+ },
+ {
+  "id": "khisaal-sheikh-sadooq",
+  "title": "Khisaal Sheikh Sadooq",
+  "creator": "http://al-mostabserin.com/",
+  "why": "classical allow-list",
+  "file": "Khisaal-Sheikh-Sadooq.pdf",
+  "size": 16366830,
+  "action": "published"
+ },
+ {
+  "id": "al-kalaam-ul-mufeed-fi-fazail-ul-quran-al-majeed..-024953",
+  "title": "AL KALAAM UL MUFEED FI FAZAIL UL QURAN AL MAJEED.. 024953",
+  "creator": "OWAIS AHMED SHEIKH",
+  "why": "classical allow-list",
+  "file": "AL KALAAM UL MUFEED FI FAZAIL UL QURAN AL MAJEED.._024953.pdf",
+  "size": 1909849,
+  "action": "published"
+ },
+ {
+  "id": "hajj-ki-asan-or-mufeed-tarteeb-hazrat-dr-fida-mohamamd-sahb",
+  "title": "حج کی آسان اور مفید ترتیب، ڈاکٹر فدا محمد صاحب Hajj Ki Asan Or Mufeed Tarteeb, Hazrat Dr Fida Mohamamd Sahb",
+  "creator": "Hazrat Dr Fida Mohamamd Sahb",
+  "why": "classical allow-list",
+  "file": "حج کی آسان اور مفید ترتیب، ڈاکٹر فدا محمد صاحب - Hajj ki Asan or Mufeed Tarteeb, Hazrat Dr Fida Mohamamd Sahb.pdf",
+  "size": 3432144,
+  "action": "published"
+ },
+ {
+  "id": "rooh-ul-hayaat-by-allama-majlisi",
+  "title": "Rooh Ul Hayaat By Allama Majlisi Urdu",
+  "creator": "www.shiabookspdf.com",
+  "why": "no pdf",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "rooh-ul-hayaat-by-allama-majlisi_202407",
+  "title": "Rooh Ul Hayaat By Allama Majlisi Urdu",
+  "creator": "www.shiabookspdf.com",
+  "why": "no pdf",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "huzoor-alaeh-salam-ki-qabar-mubarak-ki-ziyarat-wali-hadees-aur-rad-e-wahabiyat",
+  "title": "HUZOOR ALAEH SALAM KI QABAR MUBARAK KI ZIYARAT WALI HADEES AUR RAD E WAHABIYAT",
+  "creator": "MUHAMMAD RIZWAN FIKRERAZA 25",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "manaqib-e-ahmadia-w-maqamaat-e-saeedia-.",
+  "title": "Manaqib E Ahmadia W Maqamaat E Saeedia .،مناقب احمدیہ و مقامات سعیدیہ",
+  "creator": "علامہ شاہ محمد مظہر ,allama shah muhammad mazhar dehlvi",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "qandil-e-norani-fi-manaqib-e-imam-e-khurasani",
+  "title": "Qandil E Norani Fi Manaqib E Imam E Khurasani",
+  "creator": "عالمہ تسنیم کوثر ہاشمی سیفی",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "qalaid-ul-jawahir-fi-manaqib-shaikh-abdul-qadir-jeelani-.",
+  "title": "Qalaid Ul Jawahir Fi Manaqib Shaikh Abdul Qadir Jeelani ,.،قلائد الجواہر فی مناقب شیخ عبدالقادر علیہ الرحمہ",
+  "creator": "علامہ محمد یحیٰ تادنی علیہ الرحمہ،علامہ زبیر افضل عثمانی، علامہ محمد اطہر نعیمی، علامہ شمس بریلوی, allama yahya tadani, athar naeemi, shams barelvi,",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]

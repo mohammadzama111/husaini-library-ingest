@@ -214,5 +214,109 @@
   "why": "unknown author/title",
   "file": "Pakistan-Aaqliyaton-ka-Maqtal.pdf",
   "size": 40080917
+ },
+ {
+  "id": "al-jauhar-al-mufeed-fi-tahqiq-al-asanid",
+  "title": "Al-Jauhar al-Mufeed Fi Tahqiq al-Asānīd",
+  "creator": "Kauthar Ali Subhani Mazahiri",
+  "why": "possible modern/living author",
+  "file": "تذکرہ محدثین اور انکی سندیں.pdf",
+  "size": 21224780
+ },
+ {
+  "id": "ziyarat-e-madina-munawwara",
+  "title": "Ziyarat E Madina Munawwara",
+  "creator": null,
+  "why": "unknown author/title",
+  "file": "Ziyarat e Madina Munawwara.pdf",
+  "size": 2102027
+ },
+ {
+  "id": "ziyarat-roza-e-rasool-sallallhu-aliahi-wasalam",
+  "title": "Ziyarat Roza E Rasool (sallallhu Aliahi Wasalam),زیارت روضۂ رسول",
+  "creator": "مفتی محمد داؤد رضوی,mufti muhammad dawood razavi",
+  "why": "unknown author/title",
+  "file": "Ziyarat Roza e Rasool (sallallhu aliahi wasalam),زیارت روضۂ رسول.pdf",
+  "size": 25963582
+ },
+ {
+  "id": "adaabe-sohbat-o-ziyarat-e-mashaikh",
+  "title": "Adaabe Sohbat O Ziyarat E Mashaikh",
+  "creator": "سید اشرف جہانگیر سمنانی",
+  "why": "unknown author/title",
+  "file": "Adaabe Sohbat o Ziyarat e Mashaikh.pdf",
+  "size": 8604520
+ },
+ {
+  "id": "noor-ul-iman-be-ziyarat-aasaar-habib-ur-rehman-sallallhu-alaihi-wasalam_202406",
+  "title": "Noor Ul Iman Be Ziyarat Aasaar Habib Ur Rehman ( Sallallhu Alaihi Wasalam),,نور الایمان بزیارۃ آثار حبیب الرحمن ﷺ",
+  "creator": "md sajid reza",
+  "why": "unknown author/title",
+  "file": "Noor ul iman be ziyarat Aasaar Habib ur Rehman (Sallallhu alaihi wasalam),,نور الایمان بزیارۃ آثار حبیب الرحمن ﷺ.pdf",
+  "size": 80069606
+ },
+ {
+  "id": "ummul-momineen-hazrat-ayesha-siddiqua-kay-fazayil-o-manaqib",
+  "title": "Ummul Momineen Hazrat Ayesha Siddiqua Kay Fazayil O Manaqib ،ام المومنین حضرت عائشہ صدیقہ رضی اللہ عنہا کے فضائل و مناقب",
+  "creator": "علامہ محمد سمیر رضا واسطی سبحانی,allama muhammad sameer raza wasiti subhani",
+  "why": "possible modern/living author",
+  "file": "Ummul momineen Hazrat  Ayesha Siddiqua kay fazayil o manaqib   ،ام المومنین حضرت عائشہ صدیقہ رضی اللہ عنہا کے فضائل و مناقب.pdf",
+  "size": 19846044
+ },
+ {
+  "id": "Bahjat-ul-israrurduTranslationManaqibOfGhausAl-azam",
+  "title": "Bahjat-ul-Israr (Urdu translation) Manaqib of Ghaus al-Azam",
+  "creator": "Imam Abul Hasan Shantufi Shafii",
+  "why": "unknown author/title",
+  "file": "00361_BAHJAT-UL-ISRAR-ur.pdf",
+  "size": 63885862
+ },
+ {
+  "id": "Manaqib-e-Mufassir-e-Azam-e-Hind",
+  "title": "Manaqib-e-Mufassir-e-Azam-e-Hind Hazrat Allama Muhammad Ibrahim Raza Khan Qadri Razvi | Jilani Miya | Father of Huzur Taajush Shariah!",
+  "creator": null,
+  "why": "unknown author/title",
+  "file": "manaqib e mufassir e azam.pdf",
+  "size": 5657595
+ },
+ {
+  "id": "khulasat-al-manaqib-mir-sayyid-ali-hamdani",
+  "title": "Khulasat Al Manaqib Mir Sayyid Ali Hamdani",
+  "creator": "Md sajid reza",
+  "why": "unknown author/title",
+  "file": "Khulasat al-Manaqib - Mir Sayyid Ali Hamdani.pdf",
+  "size": 14070870
+ },
+ {
+  "id": "manaqib-e-sahaba",
+  "title": "Manaqib E Sahaba",
+  "creator": "علامہ محمد شہزاد مجددی سیفی",
+  "why": "unknown author/title",
+  "file": "Manaqib e Sahaba.pdf",
+  "size": 766039
+ },
+ {
+  "id": "manaqib-e-goshiya-urdu-tarjuma",
+  "title": "Manaqib E Goshiya Urdu Tarjuma",
+  "creator": "Fazlullah Shattari",
+  "why": "too big for auto",
+  "file": "Manaqib-e Goshiya Urdu Tarjuma.pdf",
+  "size": 233900646
+ },
+ {
+  "id": "manaqib-imam-azam-abu-hanifa",
+  "title": "Manaqib Imam Azam Abu Hanifa",
+  "creator": "Danish Balkhi",
+  "why": "unknown author/title",
+  "file": "Manaqib Imam Azam Abu Hanifa.pdf",
+  "size": 8830664
+ },
+ {
+  "id": "ManaqibImamAzamAbuHanifaByFactofislamsms.wordpress.comOfShakilAt00919825036786",
+  "title": "Manaqib Imam Azam Abu Hanifa By Factofislamsms.wordpress.com Of A ASHRAFI (MUREED E SAIYED MUHAMMAD MADANI MIYA)",
+  "creator": "https://factofislamsms.wordpress.com",
+  "why": "unknown author/title",
+  "file": "Manaqib Imam Azam Abu-Hanifa_by factofislamsms.wordpress.com of Shakil at 0091-9825036786.pdf",
+  "size": 19419877
  }
 ]
