@@ -1,0 +1,1 @@
+{"name":"library","registry_key":"library_ingest","cmd":["python3","-u","ingest.py"],"timeout":1800}
