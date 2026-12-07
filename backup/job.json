@@ -1,0 +1,1 @@
+{"name": "backup", "registry_key": "backup", "cmd": ["python3", "-u", "backup.py"], "timeout": 300}
