@@ -1,0 +1,35 @@
+name: daily-run
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (1) or publish (0)'
+        default: '0'
+concurrency:
+  group: daily
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils && pip install -q huggingface_hub
+      - name: Run both jobs (each independent)
+        env:
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          MAX_PUBLISH: '5'
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          INGEST_KEY: ${{ secrets.INGEST_KEY }}
+        run: python3 -u run_daily.py
+      - name: Save logs and report
+        if: always()
+        run: |
+          git config user.name "daily-runner"
+          git config user.email "runner@users.noreply.github.com"
+          git add library/review_queue.json library/ingest_log.json report/ || true
+          git diff --cached --quiet || (git commit -m "daily log" && git push)
