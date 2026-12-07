@@ -1,0 +1,1 @@
+{"name": "health", "registry_key": "health_check", "cmd": ["python3", "-u", "check.py"], "timeout": 300}
