@@ -31,5 +31,5 @@ jobs:
         run: |
           git config user.name "daily-runner"
           git config user.email "runner@users.noreply.github.com"
-          git add library/review_queue.json library/ingest_log.json report/ || true
+          git add library/review_queue.json library/ingest_log.json backup/books_latest.json report/ || true
           git diff --cached --quiet || (git commit -m "daily log" && git push)
