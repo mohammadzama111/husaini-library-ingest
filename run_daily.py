@@ -34,5 +34,6 @@ for n, r in res.items():
 os.makedirs(os.path.join(ROOT, 'report'), exist_ok=True)
 open(os.path.join(ROOT, 'report/daily_report.md'), 'w').write('\n'.join(md) + '\n')
 json.dump({'time': now, 'jobs': res}, open(os.path.join(ROOT, 'report/daily_report.json'), 'w'), indent=1)
+json.dump({'last_run_utc': now, 'all_ok': all(r['ok'] for r in res.values()), 'jobs': {n: ('ok' if r['ok'] else 'failed') for n, r in res.items()}, 'registry': {k: v.get('enabled') for k, v in REG.items()}}, open(os.path.join(ROOT, 'report/status.json'), 'w'), indent=1)
 print('\n'.join(md))
 sys.exit(0 if all(r['ok'] for r in res.values()) else 1)
