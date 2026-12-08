@@ -1,0 +1,25 @@
+# Free pipeline on GitHub Actions. Upload step is OFF (needs user-approved OAuth); manual trigger only.
+name: youtube-pipeline
+on:
+  workflow_dispatch:
+    inputs:
+      script_file: {description: "path to approved script .md", required: true}
+      hook_a: {description: "thumbnail text A", required: true}
+      hook_b: {description: "thumbnail text B", required: true}
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install pillow
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core
+      - name: Package + thumbnails + caption
+        run: |
+          python3 package_video.py "${{ inputs.script_file }}" video.mp4 "" > package.json
+          python3 pipeline/caption.py package.json > caption.json
+          python3 pipeline/thumbnail.py "${{ inputs.hook_a }}" "Hawale ke saath" "AHKAM SEEKHO" thumb "${{ inputs.hook_b }}"
+      - uses: actions/upload-artifact@v4
+        with: {name: package, path: "package.json caption.json thumb_*.png"}
+  # upload: HELD. Add only after the user approves Google OAuth (tokens in GitHub secrets, never in files).
