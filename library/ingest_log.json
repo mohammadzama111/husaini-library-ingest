@@ -160,5 +160,59 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "20241221_20241221_1222",
+  "title": "معانی الاخبار از شیخ صدوق ۔ ابن بابویہ",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "معانی الاخبار از شیخ صدوق ۔ ابن بابویہ.pdf",
+  "size": 95165663,
+  "action": "published"
+ },
+ {
+  "id": "umairastro90_yahoo_201804",
+  "title": "وسائل الشیعہ شیخ حر عاملی",
+  "creator": null,
+  "why": "no pdf",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "al-kalaam-ul-mufeed-fi-fazail-ul-quran-al-majeed..-024953",
+  "title": "AL KALAAM UL MUFEED FI FAZAIL UL QURAN AL MAJEED.. 024953",
+  "creator": "OWAIS AHMED SHEIKH",
+  "why": "classical allow-list",
+  "file": "AL KALAAM UL MUFEED FI FAZAIL UL QURAN AL MAJEED.._024953.pdf",
+  "size": 1909849,
+  "action": "published"
+ },
+ {
+  "id": "MufeedUlAnaamTarjmaHaqiqatUlIslam",
+  "title": "Mufeed Ul Anaam Tarjma Haqiqat Ul Islam / مفید الانام ترجمہ حقیقت الاسلام",
+  "creator": "علامہ قاضی ثناء اللہ پانی پتی / مولانا رسول بخش مہر آبادی",
+  "why": "classical allow-list",
+  "file": "Mufeed ul Anaam Tarjma Haqiqat ul islam.pdf",
+  "size": 3548607,
+  "action": "published"
+ },
+ {
+  "id": "ziyarat-e-jamia",
+  "title": "Ziyarat E Jamia",
+  "creator": "Shia Books Pdf",
+  "why": "classical allow-list",
+  "file": "Ziyarat-E-Jamia.pdf",
+  "size": 3679479,
+  "action": "published"
+ },
+ {
+  "id": "ManaqibHazratSayyidunaImamHassanMujtba",
+  "title": "Manaqib Hazrat Sayyiduna Imam Hassan Mujtba / مناقب حضرت سیدنا امام حسن مجتبی رضی اللہ تعالی عنہ",
+  "creator": "مولانا پیر محمد مقبول احمد سرور",
+  "why": "classical allow-list",
+  "file": "Manaqib Hazrat Sayyiduna imam Hassan Mujtba.pdf",
+  "size": 5295300,
+  "action": "published"
  }
 ]
