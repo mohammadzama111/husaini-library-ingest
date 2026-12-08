@@ -806,5 +806,45 @@
   "why": "unknown author/title",
   "file": "sayyid_zadi.pdf",
   "size": 2623049
+ },
+ {
+  "id": "ameer-mukhtar",
+  "title": "Ameer Mukhtar",
+  "creator": "www.shiabookspdf/com",
+  "why": "possible modern/living author",
+  "file": "Ameer mukhtar.pdf",
+  "size": 5231690
+ },
+ {
+  "id": "aqaid-e-torpushti",
+  "title": "Aqaid E Torpushti",
+  "creator": "علامہ شہاب الدین تورشپتی",
+  "why": "unknown author/title",
+  "file": "Aqaid  e  Torpushti.pdf",
+  "size": 39956318
+ },
+ {
+  "id": "al-haqeeqat-fi-wafat-e-ayesha-siddiqua-radi-allah-anha",
+  "title": "Al Haqeeqat Fi Wafat E Ayesha Siddiqua Radi Allah Anha ، الحقیقۃ فی وفاۃ عائشۃ الصدیقۃ رضی اللہ عنہا",
+  "creator": "علامہ محمد ثوبان اشتیاق قادری,allama soban ishtiyaq qadri",
+  "why": "unknown author/title",
+  "file": "Al haqeeqat fi Wafat e Ayesha siddiqua   radi Allah anha   ، الحقیقۃ فی وفاۃ عائشۃ الصدیقۃ رضی اللہ عنہا .pdf",
+  "size": 753394
+ },
+ {
+  "id": "analysis-of-ayauttallah-khoei-views-on-alteration-in-quran",
+  "title": "Analysis Of Ayauttallah Khoei Views On Alteration In Quran",
+  "creator": "Mansoor ul Hameed",
+  "why": "unknown author/title",
+  "file": "Analysis of Ayauttallah Khoei views on alteration in Quran.pdf",
+  "size": 4982270
+ },
+ {
+  "id": "ghavaid_201805",
+  "title": "قواعد الدین ج1",
+  "creator": null,
+  "why": "unknown author/title",
+  "file": "قواعد الدین ج۱.pdf",
+  "size": 24174269
  }
 ]
