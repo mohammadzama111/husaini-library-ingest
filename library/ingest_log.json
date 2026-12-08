@@ -214,5 +214,59 @@
   "file": "Manaqib Hazrat Sayyiduna imam Hassan Mujtba.pdf",
   "size": 5295300,
   "action": "published"
+ },
+ {
+  "id": "mazhar-ul-ajaib-fi-bayan-ul-aqaid.",
+  "title": "Mazhar Ul Ajaib Fi Bayan Ul Aqaid.،مظہر العجائب فی بیان العقائد",
+  "creator": "علامہ رحیم بخش حنفی قادری کلاچوی,allama raheem bakhsh qadri hanafi kulachvi",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "manaqibulsahaba",
+  "title": "Manaqib Ul Sahaba / مناقب صحابہ کرام",
+  "creator": "مولانا غلام دستگیر نامی / علامہ شہزاد احمد مجددی",
+  "why": "classical allow-list",
+  "file": "Manaqib ul Sahaba.pdf",
+  "size": 1070534,
+  "action": "published"
+ },
+ {
+  "id": "gharaib-ul-bayan-fi-manaqib-ul-noman",
+  "title": "Gharaib Ul Bayan Fi Manaqib Ul Noman ،غرائب البیان فی مناقب النعمان",
+  "creator": "علامہ محمد عبدالغفار , allama muhammad abdul ghaffar",
+  "why": "classical allow-list",
+  "file": "Gharaib ul bayan fi manaqib ul noman   ،غرائب البیان فی مناقب النعمان.pdf",
+  "size": 20772281,
+  "action": "published"
+ },
+ {
+  "id": "tohfa-e-nooria-sirajia-banam-manaqib-malik-ul-ulama",
+  "title": "Tohfa E Nooria Sirajia Banam Manaqib Malik Ul Ulama ،تحفۂ نوریہ سراجیہ بنام مناقب ملک العلماء",
+  "creator": "علامہ سید سراج اظہر نوری رضوی قادری، allama syed siraj azhar noori qadri",
+  "why": "classical allow-list",
+  "file": "Tohfa e Nooria Sirajia Banam Manaqib Malik ul Ulama   ،تحفۂ نوریہ سراجیہ  بنام مناقب ملک العلماء.pdf",
+  "size": 1690039,
+  "action": "published"
+ },
+ {
+  "id": "ManaqibSiddiqeAkbar",
+  "title": "Manaqib Siddiqe Akbar / مناقب صدیق اکبر رضی اللہ تعالی عنہ",
+  "creator": "مولانا محمد مقبول احمد سرور",
+  "why": "classical allow-list",
+  "file": "Manaqib Siddiqe Akbar .pdf",
+  "size": 19839737,
+  "action": "published"
+ },
+ {
+  "id": "manaqib-khulafa-e-rashideen",
+  "title": "Manaqib Khulafa E Rashideen، مناقب خلفائے راشدین رضی اللہ عنھم",
+  "creator": "پیر غلام دستگیر نامی لاہوری,Pir ghulam dastagir naami",
+  "why": "classical allow-list",
+  "file": "Manaqib khulafa e rashideen، مناقب خلفائے راشدین رضی اللہ عنھم .pdf",
+  "size": 36403151,
+  "action": "published"
  }
 ]

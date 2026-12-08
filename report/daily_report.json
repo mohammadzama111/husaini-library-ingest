@@ -1,24 +1,24 @@
 {
- "time": "2026-12-08 04:04 UTC",
+ "time": "2026-12-08 06:34 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 509 books (previous 509); public columns only, no emails",
+   "summary": "backup: saved 514 books (previous 509); public columns only, no emails",
    "error": ""
   },
   "health": {
    "ok": true,
-   "summary": "health: both sites up and identical, database ok (509 books)",
+   "summary": "health: both sites up and identical, database ok (514 books)",
    "error": ""
   },
   "library": {
    "ok": true,
-   "summary": "stats {'PUBLISH': 11, 'REVIEW': 23, 'SKIP': 1, 'DUP': 11} published 5 review_queue 90",
+   "summary": "stats {'PUBLISH': 5, 'REVIEW': 11, 'SKIP': 1, 'DUP': 12} published 5 review_queue 101",
    "error": ""
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 514 books, 33 added in last 24h, 90 waiting in review queue",
+   "summary": "summary: library 519 books, 30 added in last 24h, 101 waiting in review queue",
    "error": ""
   },
   "youtube": {
