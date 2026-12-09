@@ -268,5 +268,32 @@
   "file": "Manaqib khulafa e rashideen، مناقب خلفائے راشدین رضی اللہ عنھم .pdf",
   "size": 36403151,
   "action": "published"
+ },
+ {
+  "id": "aqeeda-saheeha-abul-hussain-ali",
+  "title": "Aqeeda Saheeha Abul Hussain Ali عقیدہِ صحیحہ ابوالحسین علی",
+  "creator": "Abu al Hussein Ali",
+  "why": "no pdf",
+  "file": null,
+  "size": null,
+  "action": "skip"
+ },
+ {
+  "id": "2_20230725_20230725_0916",
+  "title": "الخصال ـ جلد 2",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "الخصال ـ جلد 2.pdf",
+  "size": 88978552,
+  "action": "published"
+ },
+ {
+  "id": "2_20230725_20230725_1024",
+  "title": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 2",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 2.pdf",
+  "size": 23760238,
+  "action": "published"
  }
 ]
