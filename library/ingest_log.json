@@ -295,5 +295,32 @@
   "file": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 2.pdf",
   "size": 23760238,
   "action": "published"
+ },
+ {
+  "id": "1_20230725_20230725_0916",
+  "title": "الخصال ـ جلد 1",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "الخصال ـ جلد 1.pdf",
+  "size": 76025967,
+  "action": "published"
+ },
+ {
+  "id": "1_20230725_20230725_1024",
+  "title": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 1",
+  "creator": null,
+  "why": "classical allow-list",
+  "file": "کتاب مستطاب الشافی اردو ترجمہ اصول کافی ـ جلد 1.pdf",
+  "size": 58502864,
+  "action": "published"
+ },
+ {
+  "id": "tohfat-ul-awaam",
+  "title": "Tohfat Ul Awaam urdu",
+  "creator": "www.shiabookspdf.com",
+  "why": "no pdf",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]
