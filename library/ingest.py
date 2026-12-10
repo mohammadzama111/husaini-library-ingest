@@ -20,8 +20,10 @@ ALLOW = [  # regex, classical authors / works only; everything else goes to revi
  r'usool? ?e? ?kaa?fi', r'\bal-?kaa?fi\b', 'اصول کافی', 'فروع الکافی', r'\bmajlisi\b', 'مجلسی', r'bihar ?(ul|al|-ul)? ?anwar', 'بحار الانوار',
  r'ibn ?e? ?shahr', 'شہر آشوب', 'شهر آشوب', r'sahifa(h)? ?e? ?(sajj?ad|kamila)', 'صحیفہ سجادیہ', 'صحیفه سجادیه', r'nahj(ul|-ul| ul| al|-al)? ?e? ?balagh', 'نہج البلاغہ', 'نهج البلاغه',
  r'maqtal e? ?(abi ?mikhnaf|mufid|mufeed|khwarizmi|khawarzmi|darbandi|sadooq|saduq)', 'مقتل ابی مخنف', 'مقتل خوارزمی', 'مقتل دربندی', r'ziyarat e (ashura|jamia|waris)', r'mafatih', 'مفاتیح الجنان', r'tabrasi', 'طبرسی', 'احتجاج', r'ihtijaj', r'\buyun\b', 'عیون اخبار',
- r'\bkhisal\b', 'الخصال', r'\btusi\b', 'طوسی', r'\bilal[- ]?(ul|ush|al)[- ]?shara', 'علل الشرائع', r'\bamali\b', 'امالی', 'مناقب', r'manaqib e? ?(ale|aal)',
+ r'\bkhisal\b', 'الخصال', r'\btusi\b', 'طوسی', r'\bilal[- ]?(ul|ush|al)[- ]?shara', 'علل الشرائع', r'\bamali\b', 'امالی', r'manaqib e? ?(ale|aal)',
 ]
+BROAD = ['مناقب']  # generic manaqib mention alone is not enough to auto-publish
+BROAD_LATIN = re.compile(r'\bmanaqib\b')
 DENY = [  # skip: sunni, occult, school/modern, polemics, unclear
  'sunni','سنی','deobandi','دیوبند','barelvi','wahabi','salafi','hanafi','bukhari','muslim sharif','tirmidhi','abu dawood','ibn kathir','ibn taymiyyah',
  'rawafiz','روافض','shaikhain','شیخین','afzali','افضلیت','radd','mazhab e haq','nasibi','ناصبی','takfir','tabarra',
@@ -66,6 +68,7 @@ def classify(title, creator):
     if any(d in s for d in DENY): return 'SKIP', 'deny-list'
     if any(l in s for l in LIVING_HINT): return 'REVIEW', 'possible modern/living author'
     if any(re.search(a, s) for a in ALLOW): return 'PUBLISH', 'classical allow-list'
+    if any(b in s for b in BROAD) or BROAD_LATIN.search(s): return 'REVIEW', 'generic manaqib match'
     return 'REVIEW', 'unknown author/title'
 
 QUERIES = [
