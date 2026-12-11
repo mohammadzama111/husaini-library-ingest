@@ -1,9 +1,9 @@
 {
- "last_run_utc": "2026-12-10 18:25 UTC",
- "all_ok": true,
+ "last_run_utc": "2026-12-11 19:42 UTC",
+ "all_ok": false,
  "jobs": {
   "backup": "ok",
-  "health": "ok",
+  "health": "failed",
   "library": "ok",
   "summary": "ok",
   "youtube": "ok"

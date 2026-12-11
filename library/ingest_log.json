@@ -322,5 +322,14 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "kashf-ul-talbees-radd-e-shia",
+  "title": "Kashf Ul Talbees Radd E Shia کشف التلبیس (رد نور ایمان ) المعروف بہ الہادی",
+  "creator": "allama syed walayat ali shah,علامہ سید ولائت علی شاہ",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]
