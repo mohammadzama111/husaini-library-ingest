@@ -331,5 +331,14 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "afzaliyat-e-shaikhain-aur-irshadat-e-mutazavi",
+  "title": "Afzaliyat E Shaikhain Aur Irshadat E Mutazavi",
+  "creator": "مفتی نذیر احمد سیالوی",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]

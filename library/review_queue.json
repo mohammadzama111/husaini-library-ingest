@@ -1054,5 +1054,45 @@
   "why": "too big for auto",
   "file": "تفسیر نور الثقلین ـ جلد 7.pdf",
   "size": 132871363
+ },
+ {
+  "id": "kalab-ul-havia",
+  "title": "Kalab Ul Havia",
+  "creator": "علامہ سیداحمدعلی شاہ ترمذی حنفی سیفی",
+  "why": "unknown author/title",
+  "file": "Kalab ul Havia.pdf",
+  "size": 2209852
+ },
+ {
+  "id": "fazail-e-abu-bakar-siddeeq",
+  "title": "Fazail E Abu Bakar Siddeeq",
+  "creator": "امام جلال الدین سیوطی / علامہ محمد شہزاد مجددی",
+  "why": "unknown author/title",
+  "file": "Fazail e Abu Bakar Siddeeq.pdf",
+  "size": 3658821
+ },
+ {
+  "id": "ghali-bad-tareen-makhlooq",
+  "title": "Ghali Bad Tareen Makhlooq",
+  "creator": "Allama Muhammad Ahmad Fatimi",
+  "why": "unknown author/title",
+  "file": "Ghali BadTareen Makhlooq.pdf",
+  "size": 831082
+ },
+ {
+  "id": "gustakhon-say-ittehad-o-ishterak",
+  "title": "Gustakhon Say Ittehad O Ishterak ،گستاخوں سے اتحاد و اشتراک",
+  "creator": "علامہ محمد حسن علی رضوی بریلوی,allam muhammad hassan ali razavi",
+  "why": "unknown author/title",
+  "file": "Gustakhon say ittehad o ishterak   ،گستاخوں سے اتحاد و اشتراک.pdf",
+  "size": 8614339
+ },
+ {
+  "id": "hidayat-ul-ghavi-ba-irshadaat-e-ali",
+  "title": "Hidayat Ul Ghavi Ba Irshadaat E Ali,ھدایۃ الغوی بار شادات علی",
+  "creator": "علامہ ابو محمد سید دیدار علی شاہ ،allama syd abu muhammad didar ali shah,",
+  "why": "unknown author/title",
+  "file": "Hidayat ul ghavi ba irshadaat e Ali,ھدایۃ الغوی بار شادات علی.pdf",
+  "size": 39620469
  }
 ]
