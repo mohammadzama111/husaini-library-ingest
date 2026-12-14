@@ -52,7 +52,9 @@ def book_urls(n_sitemaps):
 # The site fills `sect` in for everything it hosts, so the field alone cannot catch a book
 # whose title says it refutes Shia fiqh. Those titles go to a review file for a human look
 # instead of straight into the publish list.
-SUSPECT = re.compile(r'جواب|رد |ردّ|حنفیہ|سنی|رضویہ|قادری|بریلوی|دیوبند|وہابیت|ناصبی|in answer to|refutation', re.I)
+SUSPECT = re.compile(
+    r'جواب|رد |ردّ|حنفیہ|سنی|رضویہ|رضوی|قادری|بریلوی|دیوبند|وہابیت|ناصبی|سلفی|اہل حدیث|نعیمی|امجد علی|'
+    r'مناظر اہل سنت|فاتح رضائیت|in answer to|refutation|refutation of', re.I)
 
 
 def record_for(url):
@@ -110,7 +112,8 @@ def main():
                     nopair += 1; continue
                 if rec['sect'] and rec['sect'] != 'shia':
                     skipped_sect += 1; continue
-                if SUSPECT.search(rec['title']):
+                if SUSPECT.search(rec['title']) or SUSPECT.search(rec.get('author') or ''):
+                    rec['why'] = 'title or author names a refutation / an Ahle Sunnat author'
                     rev.append(rec); continue
                 n = norm(rec['title'])
                 if n in have or n in staged_titles:
