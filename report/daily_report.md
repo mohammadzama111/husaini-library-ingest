@@ -1,7 +1,8 @@
-Daily report 2026-12-14 02:07 UTC
-OK backup: backup: saved 1372 books (previous 1372); public columns only, no emails
-OK health: health: both sites on the same build (raw c25abe05b4 vs bfba6a58b7, mirror noindex ignored), database ok (1372 books)
-OK library: stats {'PUBLISH': 0, 'REVIEW': 0, 'SKIP': 0, 'DUP': 14} published 0 review_queue 141
-OK publish_ids: published 1 of 2 (1 skipped)
-OK summary: summary: library 1373 books, 50 added in last 24h, 141 waiting in review queue
+Daily report 2026-12-14 02:23 UTC
+OK backup: backup: saved 1373 books (previous 1372); public columns only, no emails
+FAILED health: health: PROBLEM hosts differ: e36667e786 vs d40f3593e3 (raw 78e40eb20f vs bfba6a58b7)
+OK library: stats {'PUBLISH': 0, 'REVIEW': 10, 'SKIP': 1, 'DUP': 17} published 0 review_queue 151
+OK publish_ids: publish_ids: no staged ids, nothing to do
+OK publish_web: published 6 of 9
+OK summary: summary: library 1379 books, 50 added in last 24h, 151 waiting in review queue
 OK youtube: off
