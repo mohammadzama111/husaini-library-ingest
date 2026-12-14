@@ -1,19 +1,19 @@
 {
- "time": "2026-12-14 02:23 UTC",
+ "time": "2026-12-14 02:35 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 1373 books (previous 1372); public columns only, no emails",
+   "summary": "backup: saved 1401 books (previous 1373); public columns only, no emails",
    "error": ""
   },
   "health": {
    "ok": false,
-   "summary": "health: PROBLEM hosts differ: e36667e786 vs d40f3593e3 (raw 78e40eb20f vs bfba6a58b7)",
+   "summary": "health: PROBLEM hosts differ: 185124dbac vs d40f3593e3 (raw 86cf705999 vs bfba6a58b7)",
    "error": ""
   },
   "library": {
    "ok": true,
-   "summary": "stats {'PUBLISH': 0, 'REVIEW': 10, 'SKIP': 1, 'DUP': 17} published 0 review_queue 151",
+   "summary": "stats {'PUBLISH': 0, 'REVIEW': 0, 'SKIP': 0, 'DUP': 17} published 0 review_queue 151",
    "error": ""
   },
   "publish_ids": {
@@ -23,12 +23,12 @@
   },
   "publish_web": {
    "ok": true,
-   "summary": "published 6 of 9",
+   "summary": "published 6 of 8",
    "error": ""
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 1379 books, 50 added in last 24h, 151 waiting in review queue",
+   "summary": "summary: library 1428 books, 50 added in last 24h, 151 waiting in review queue",
    "error": ""
   },
   "youtube": {
