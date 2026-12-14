@@ -60,6 +60,10 @@ def record_for(url):
     title = (re.findall(r'<title>([^<]*)</title>', p) or [''])[0].replace(' - Islamic sources', '').strip()
     recs = re.findall(r'"fields":\{"act_file":\[\{"act_file_name":"[^"]*","act_file_format":"pdf","act_file_doc":"([^"]+)"\}\].*?"act_joint_title":\{"title":"[^"]*","value":"([^"]*)"\}', p)
     pdf = next((u for u, t in recs if t.strip() == title), None)
+    if pdf:
+        # the record is JSON, so a filename with & arrives as \u0026 and a urllib request
+        # rejects it; decode the escapes before the url is ever used
+        pdf = pdf.encode('utf-8').decode('unicode_escape').encode('latin-1').decode('utf-8', 'replace')
     if not pdf:
         return None
     sect = ''
