@@ -1,0 +1,36 @@
+name: publish-ids
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Internet Archive identifiers (comma or space separated)'
+        required: true
+      dry_run:
+        description: 'Dry run (1) or publish (0)'
+        default: '1'
+permissions:
+  contents: write
+concurrency:
+  group: publish-ids
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils && pip install -q huggingface_hub
+      - name: Publish reviewed ids
+        env:
+          IDS: ${{ inputs.ids }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          INGEST_KEY: ${{ secrets.INGEST_KEY }}
+        run: python3 -u library/publish_ids.py
+      - name: Save publish log
+        if: always()
+        run: |
+          git config user.name "publisher"
+          git config user.email "runner@users.noreply.github.com"
+          git add library/publish_ids_log.json || true
+          git diff --cached --quiet || (git commit -m "publish log" && git push)
