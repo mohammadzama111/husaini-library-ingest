@@ -1,10 +1,11 @@
 {
- "last_run_utc": "2026-12-14 02:05 UTC",
- "all_ok": false,
+ "last_run_utc": "2026-12-14 02:07 UTC",
+ "all_ok": true,
  "jobs": {
   "backup": "ok",
-  "health": "failed",
+  "health": "ok",
   "library": "ok",
+  "publish_ids": "ok",
   "summary": "ok",
   "youtube": "ok"
  },
@@ -17,6 +18,7 @@
   "x_twitter": false,
   "health_check": true,
   "backup": true,
-  "daily_summary": true
+  "daily_summary": true,
+  "publish_ids": true
  }
 }

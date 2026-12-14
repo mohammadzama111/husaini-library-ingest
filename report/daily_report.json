@@ -1,5 +1,5 @@
 {
- "time": "2026-12-14 02:05 UTC",
+ "time": "2026-12-14 02:07 UTC",
  "jobs": {
   "backup": {
    "ok": true,
@@ -7,18 +7,23 @@
    "error": ""
   },
   "health": {
-   "ok": false,
-   "summary": "health: PROBLEM hosts differ: c25abe05b4 vs bfba6a58b7",
+   "ok": true,
+   "summary": "health: both sites on the same build (raw c25abe05b4 vs bfba6a58b7, mirror noindex ignored), database ok (1372 books)",
    "error": ""
   },
   "library": {
    "ok": true,
-   "summary": "stats {'PUBLISH': 0, 'REVIEW': 2, 'SKIP': 0, 'DUP': 14} published 0 review_queue 141",
+   "summary": "stats {'PUBLISH': 0, 'REVIEW': 0, 'SKIP': 0, 'DUP': 14} published 0 review_queue 141",
+   "error": ""
+  },
+  "publish_ids": {
+   "ok": true,
+   "summary": "published 1 of 2 (1 skipped)",
    "error": ""
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 1372 books, 50 added in last 24h, 141 waiting in review queue",
+   "summary": "summary: library 1373 books, 50 added in last 24h, 141 waiting in review queue",
    "error": ""
   },
   "youtube": {
