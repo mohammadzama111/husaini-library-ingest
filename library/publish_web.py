@@ -10,13 +10,18 @@ Input: library/staged_web.json - a list of {id, title, author, url}
 Env:   DRY_RUN (1 default), HF_TOKEN, INGEST_KEY
 Prints one line per book and a final "published N of M".
 """
-import os, sys, json, re, hashlib, subprocess, urllib.request, glob, shutil, time
+import os, sys, json, re, hashlib, subprocess, urllib.request, urllib.parse, glob, shutil, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import publish
 
+def safe_url(url):
+    # the site stores some files under names with spaces and Urdu letters; quote the path
+    parts = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, urllib.parse.quote(parts.path), parts.query, ''))
+
 def fetch(url, dest, timeout=300):
-    req = urllib.request.Request(url, headers={'User-Agent': 'HusainiLibraryIngest/1.0'})
+    req = urllib.request.Request(safe_url(url), headers={'User-Agent': 'HusainiLibraryIngest/1.0'})
     with urllib.request.urlopen(req, timeout=timeout) as r, open(dest, 'wb') as o:
         shutil.copyfileobj(r, o)
 
@@ -52,7 +57,8 @@ def publish_url(rec):
         print(('OK    ' if ok else 'FAIL  ') + '%s | %s | %.1f MB' % (bid, title, size / 1048576))
         return ok
     except Exception as e:
-        print('ERROR %s | %s | %s' % (rec.get('id'), title, type(e).__name__)); return False
+        msg = '%s: %s' % (type(e).__name__, e)
+        print('ERROR %s | %s | %s' % (rec.get('id'), title, msg[:120])); return False
     finally:
         shutil.rmtree(work, ignore_errors=True)
 
@@ -65,13 +71,24 @@ def main():
         print('publish_web: staged list is empty, nothing to do'); return 0
     dry = os.environ.get('DRY_RUN', '1') != '0'
     done = 0
+    lines = []
     for rec in items:
         if not rec.get('url'):
             print('SKIP  %s | no url' % rec.get('id')); continue
         if dry:
             print('WOULD %s | %s | %s' % (rec.get('id'), rec.get('title'), rec['url'].split('/')[-1])); continue
-        if publish_url(rec): done += 1
+        ok = publish_url(rec)
+        lines.append('%s %s | %s' % ('OK  ' if ok else 'FAIL', rec.get('title'), rec['url']))
+        if ok: done += 1
         time.sleep(1)
+    try:
+        rep = os.path.join(HERE, '..', 'report')
+        os.makedirs(rep, exist_ok=True)
+        open(os.path.join(rep, 'publish_web.md'), 'w', encoding='utf-8').write(
+            '# publish_web %s\npublished %d of %d\n\n%s\n' % (
+                time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), done, len(items), '\n'.join(lines)))
+    except Exception:
+        pass
     print('published %d of %d' % (done, len(items)))
     return 0
 
