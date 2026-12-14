@@ -82,7 +82,11 @@ def main():
     have = live_titles()
     staged_titles = {norm(x['title']) for x in staged}
     urls = book_urls(n_sm)
-    print('sitemap urls:', len(urls))
+    seenpath = os.path.join(HERE, 'harvest_seen.json')
+    seen = set(json.load(open(seenpath, encoding='utf-8'))) if os.path.exists(seenpath) else set()
+    before = len(urls)
+    urls = [u for u in urls if u.rsplit('/', 1)[-1] not in seen]
+    print('sitemap urls: %d (%d already examined, %d to go)' % (before, len(seen), len(urls)))
     added = skipped_sect = dup = nopair = 0
     scanned = 0
     # walk in chunks and save after each one: a long sitemap must not lose the work done
@@ -104,6 +108,8 @@ def main():
                     dup += 1; continue
                 staged.append(rec); staged_titles.add(n); added += 1
         json.dump(staged, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        seen |= {u.rsplit('/', 1)[-1] for u in chunk}
+        json.dump(sorted(seen), open(seenpath, 'w', encoding='utf-8'))
         print('  scanned %d, added %d' % (scanned, added), flush=True)
     json.dump(staged, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('staged now %d (+%d this pass); skipped: %d not shia, %d already live/staged, %d no matching record' % (len(staged), added, skipped_sect, dup, nopair))
