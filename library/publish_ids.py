@@ -20,7 +20,7 @@ def main():
         raw = open(path, encoding='utf-8').read()
     ids = [x.strip() for x in raw.replace(',', ' ').split() if x.strip()]
     if not ids:
-        print('no ids given'); return 1
+        print('publish_ids: no staged ids, nothing to do'); return 0
     dry = os.environ.get('DRY_RUN', '1') != '0'
     have = ingest.existing_titles()
     logpath = os.path.join(HERE, 'publish_ids_log.json')

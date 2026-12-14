@@ -50,6 +50,12 @@
    "enabled": true,
    "login": false,
    "owner": "summary (read-only, public data)"
+  },
+  "publish_ids": {
+   "enabled": true,
+   "login": false,
+   "owner": "library agent",
+   "note": "manual only: publishes library/staged_ids.txt, no-op when the list is empty"
   }
  }
 }

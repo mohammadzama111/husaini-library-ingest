@@ -1,0 +1,1 @@
+{"name":"publish_ids","registry_key":"publish_ids","cmd":["python3","-u","../library/publish_ids.py"],"timeout":1800}
