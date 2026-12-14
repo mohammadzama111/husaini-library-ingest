@@ -1,19 +1,19 @@
 {
- "time": "2026-12-14 03:29 UTC",
+ "time": "2026-12-14 19:25 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 1435 books (previous 1432); public columns only, no emails",
+   "summary": "backup: saved 1434 books (previous 1435); public columns only, no emails",
    "error": ""
   },
   "health": {
    "ok": true,
-   "summary": "health: OK (mirror lag is a scheduled catch-up, not a failure)",
+   "summary": "health: OK",
    "error": ""
   },
   "library": {
    "ok": true,
-   "summary": "stats {'PUBLISH': 0, 'REVIEW': 1, 'SKIP': 1, 'DUP': 18} published 0 review_queue 154",
+   "summary": "stats {'PUBLISH': 0, 'REVIEW': 3, 'SKIP': 0, 'DUP': 17} published 0 review_queue 157",
    "error": ""
   },
   "publish_ids": {
@@ -23,12 +23,12 @@
   },
   "publish_web": {
    "ok": true,
-   "summary": "published 1 of 1",
+   "summary": "publish_web: staged list is empty, nothing to do",
    "error": ""
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 1435 books, 50 added in last 24h, 154 waiting in review queue",
+   "summary": "summary: library 1434 books, 50 added in last 24h, 157 waiting in review queue",
    "error": ""
   },
   "youtube": {
