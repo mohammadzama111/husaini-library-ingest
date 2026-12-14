@@ -34,7 +34,8 @@ def publish_url(rec):
         fetch(url, pdf)
         size = os.path.getsize(pdf)
         if size < 20000 or open(pdf, 'rb').read(5) != b'%PDF-':
-            print('NOTPDF %s | %s' % (rec.get('id'), title)); return False
+            msg = 'not a pdf (%d bytes)' % size
+            print('NOTPDF %s | %s | %s' % (rec.get('id'), title, msg)); return False, msg
         subprocess.run(['pdftoppm', '-f', '1', '-l', '1', '-jpeg', '-scale-to', '600',
                         '-jpegopt', 'quality=72', pdf, '%s/cov' % work], check=True)
         cov = glob.glob('%s/cov-*.jpg' % work)[0]
@@ -55,10 +56,10 @@ def publish_url(rec):
         with urllib.request.urlopen(req, timeout=60) as r:
             ok = r.status in (200, 204)
         print(('OK    ' if ok else 'FAIL  ') + '%s | %s | %.1f MB' % (bid, title, size / 1048576))
-        return ok
+        return ok, ('' if ok else 'the database refused the row')
     except Exception as e:
-        msg = '%s: %s' % (type(e).__name__, e)
-        print('ERROR %s | %s | %s' % (rec.get('id'), title, msg[:120])); return False
+        msg = '%s: %s' % (type(e).__name__, str(e)[:160])
+        print('ERROR %s | %s | %s' % (rec.get('id'), title, msg)); return False, msg
     finally:
         shutil.rmtree(work, ignore_errors=True)
 
@@ -77,8 +78,9 @@ def main():
             print('SKIP  %s | no url' % rec.get('id')); continue
         if dry:
             print('WOULD %s | %s | %s' % (rec.get('id'), rec.get('title'), rec['url'].split('/')[-1])); continue
-        ok = publish_url(rec)
-        lines.append('%s %s | %s' % ('OK  ' if ok else 'FAIL', rec.get('title'), rec['url']))
+        ok, why = publish_url(rec)
+        lines.append('%s %s | %s%s' % ('OK  ' if ok else 'FAIL', rec.get('title'), rec['url'],
+                                       ('  <- ' + why) if why else ''))
         if ok: done += 1
         time.sleep(1)
     try:
