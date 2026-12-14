@@ -56,6 +56,12 @@
    "login": false,
    "owner": "library agent",
    "note": "manual only: publishes library/staged_ids.txt, no-op when the list is empty"
+  },
+  "publish_web": {
+   "enabled": true,
+   "login": false,
+   "owner": "library agent",
+   "note": "manual only: publishes library/staged_web.json (direct PDF urls), no-op when empty"
   }
  }
 }
