@@ -49,6 +49,12 @@ def book_urls(n_sitemaps):
         urls += [u for u in re.findall(r'<loc>([^<]+)</loc>', xml) if '/archives/book/' in u]
     return urls
 
+# The site fills `sect` in for everything it hosts, so the field alone cannot catch a book
+# whose title says it refutes Shia fiqh. Those titles go to a review file for a human look
+# instead of straight into the publish list.
+SUSPECT = re.compile(r'جواب|رد |ردّ|حنفیہ|سنی|رضویہ|قادری|بریلوی|دیوبند|وہابیت|ناصبی|in answer to|refutation', re.I)
+
+
 def record_for(url):
     # the sitemap lists WordPress archive permalinks; the front end serves the same book
     # at /ur/books/<slug>, which is where the record JSON lives
@@ -87,6 +93,7 @@ def main():
     before = len(urls)
     urls = [u for u in urls if u.rsplit('/', 1)[-1] not in seen]
     print('sitemap urls: %d (%d already examined, %d to go)' % (before, len(seen), len(urls)))
+    rev = []
     added = skipped_sect = dup = nopair = 0
     scanned = 0
     # walk in chunks and save after each one: a long sitemap must not lose the work done
@@ -103,6 +110,8 @@ def main():
                     nopair += 1; continue
                 if rec['sect'] and rec['sect'] != 'shia':
                     skipped_sect += 1; continue
+                if SUSPECT.search(rec['title']):
+                    rev.append(rec); continue
                 n = norm(rec['title'])
                 if n in have or n in staged_titles:
                     dup += 1; continue
@@ -112,6 +121,10 @@ def main():
         json.dump(sorted(seen), open(seenpath, 'w', encoding='utf-8'))
         print('  scanned %d, added %d' % (scanned, added), flush=True)
     json.dump(staged, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if rev:
+        rp = os.path.join(HERE, 'web_review.json')
+        old = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else []
+        json.dump(old + rev, open(rp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('staged now %d (+%d this pass); skipped: %d not shia, %d already live/staged, %d no matching record' % (len(staged), added, skipped_sect, dup, nopair))
     for r in staged[-added:] if added else []:
         print('  +', r['sect'] or '?', '|', r['title'][:60], '|', r['url'].split('/')[-1][:50])
