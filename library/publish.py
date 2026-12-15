@@ -33,10 +33,12 @@ def publish(rec, f):
         api.upload_file(path_or_fileobj=pdf, path_in_repo=f'books/{bid}.pdf', repo_id=REPO, repo_type='dataset')
         api.upload_file(path_or_fileobj=f'{work}/{bid}.jpg', path_in_repo=f'books/{bid}.jpg', repo_id=REPO, repo_type='dataset')
         title = re.sub(r'\.pdf$', '', name, flags=re.I).strip() or rec['title']
+        # The source *page*, not just the site: a row that records only a domain cannot be
+        # checked against what it came from later, and 1,490 rows arrived that way.
         row = {'id': bid, 'title': title, 'author': '', 'file_name': name, 'file_type': 'application/pdf', 'file_size': size,
                'uploaded_by': 'husaini_library', 'downloads': 0, 'cover_color': '#4c8c6a',
                'file_url': f'https://huggingface.co/datasets/{REPO}/resolve/main/books/{bid}.pdf', 'storage_path': f'books/{bid}.pdf',
-               'category': category(title), 'description': 'EN: ' + rec['title'] + ' (source: Internet Archive ' + ident + ')'}
+               'category': category(title), 'description': 'EN: ' + rec['title'] + ' (source: https://archive.org/details/' + ident + ')'}
         body = json.dumps({'p_key': os.environ['INGEST_KEY'], 'p_row': row}).encode()
         req = urllib.request.Request(f'{SB}/rest/v1/rpc/ingest_book', data=body, method='POST',
                                      headers={'apikey': ANON, 'Content-Type': 'application/json'})
