@@ -26,6 +26,8 @@ def fetch(url, dest, timeout=300):
         shutil.copyfileobj(r, o)
 
 def publish_url(rec):
+    # rec['page'] is the book's page on the source site (harvest_web keeps it). The row
+    # records that page, so the book can always be traced back to what it was copied from.
     url = rec['url']; title = (rec.get('title') or '').strip()
     bid = 'w' + hashlib.sha1(url.encode()).hexdigest()[:11]
     work = '/tmp/web_%s' % bid; os.makedirs(work, exist_ok=True)
@@ -49,7 +51,7 @@ def publish_url(rec):
                'cover_color': '#4c8c6a',
                'file_url': 'https://huggingface.co/datasets/%s/resolve/main/books/%s.pdf' % (publish.REPO, bid),
                'storage_path': 'books/%s.pdf' % bid, 'category': publish.category(title),
-               'description': 'EN: %s (source: %s)' % (title, rec.get('source') or url)}
+               'description': 'EN: %s (source: %s)' % (title, rec.get('page') or rec.get('source') or url)}
         body = json.dumps({'p_key': os.environ['INGEST_KEY'], 'p_row': row}).encode()
         req = urllib.request.Request('%s/rest/v1/rpc/ingest_book' % publish.SB, data=body, method='POST',
                                      headers={'apikey': publish.ANON, 'Content-Type': 'application/json'})
