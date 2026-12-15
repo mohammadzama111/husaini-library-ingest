@@ -1,0 +1,125 @@
+{
+ "id": "mab_167d71dc2c",
+ "state": "removed from public.books on 2026-12-15 18:12:20 IST by the uploader; not restored; held off the shelf by scripts/drop_list.txt",
+ "evidence": {
+  "fragment": "captured by the host agent at 17:29 IST on 2026-12-15, before the delete, while reviewing the 47-book batch",
+  "id_derivation": "mab_ + sha1(drive_id 1PbI3dnnSenbjK41I4dpKVJdxbGYhkzeR)[:10]; recomputed by the uploader and matched",
+  "file_measured": "downloaded from Hugging Face 2026-12-15 and measured: 3737901 bytes, starts with %PDF-; cover 45612 bytes, JPEG 418x600"
+ },
+ "fields": {
+  "id": {
+   "value": "mab_167d71dc2c",
+   "label": "ORIGINAL",
+   "source": "fragment; also derived from the source page's Drive id and matched"
+  },
+  "title": {
+   "value": "جواب القبقاب لآل الخنازیر والکلاب",
+   "label": "ORIGINAL",
+   "source": "fragment; identical to the source page's book name"
+  },
+  "author": {
+   "value": "حسین علی 1",
+   "label": "ORIGINAL",
+   "source": "fragment and the uploader's scrape record - the page's author chip text including the site's trailing counter. The page itself reads حاجی حسین علی; the display layer strips the counter and the source record shows the fuller form"
+  },
+  "category": {
+   "value": "Aqaid",
+   "label": "ORIGINAL",
+   "source": "fragment"
+  },
+  "description": {
+   "value": "Urdu book, maablib.org free edition. Source: https://maablib.org/jawab-al-qabqaab-by-haji-hussain-ali/",
+   "label": "ORIGINAL",
+   "source": "fragment"
+  },
+  "upload_date": {
+   "value": "2026-12-15T11:35:25.820803+00:00",
+   "label": "ORIGINAL",
+   "source": "fragment - microsecond precision, the field no backup holds"
+  },
+  "file_name": {
+   "value": "جواب القبقاب لآل الخنازیر والکلاب.pdf",
+   "label": "DERIVED",
+   "source": "importer rule title[:120] + '.pdf'; the exact original string was not captured"
+  },
+  "file_type": {
+   "value": "application/pdf",
+   "label": "DERIVED",
+   "source": "constant in the importer and in ingest_book()"
+  },
+  "file_size": {
+   "value": 3737901,
+   "label": "VERIFIED",
+   "source": "measured from the file itself on 2026-12-15; matches the uploader's figure"
+  },
+  "uploaded_by": {
+   "value": "husaini_library",
+   "label": "DERIVED",
+   "source": "constant; every sibling row of the same batch carries it"
+  },
+  "uploader_id": {
+   "value": "c781dc57-63c5-4e91-9eae-eec62ff3479e",
+   "label": "DERIVED",
+   "source": "constant; sibling rows and ingest_book() confirm"
+  },
+  "downloads": {
+   "value": 0,
+   "label": "DERIVED",
+   "source": "insert-time value; the row was never published, so no reads were possible"
+  },
+  "cover_color": {
+   "value": "#4c8c6a",
+   "label": "DERIVED",
+   "source": "constant for maablib imports; sibling rows confirm"
+  },
+  "file_url": {
+   "value": "https://huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/books/mab_167d71dc2c.pdf",
+   "label": "VERIFIED",
+   "source": "returns 200 application/pdf"
+  },
+  "storage_path": {
+   "value": "books/mab_167d71dc2c.pdf",
+   "label": "VERIFIED",
+   "source": "object exists in the dataset; cover at books/mab_167d71dc2c.jpg"
+  },
+  "status": {
+   "value": "approved",
+   "label": "DERIVED",
+   "source": "importer default; all 1543 rows in the table are approved - the count of non-approved rows is 0"
+  }
+ },
+ "private_restore_check": {
+  "site_surfaces": "private: drop_list exclusion keeps it out of the catalogue, both hosts, sitemap, books.html, new.html, category pages and app search; page returns 404 on both hosts today",
+  "public_database": "NOT private: the anon publishable key ships in the site's own JavaScript and an anon SELECT on books with the catalogue's column list returns whole rows with no status filter. There are no non-approved rows to test, but the API applies no row-level filter - only gen_catalogue's query does",
+  "hugging_face": "already public: the dataset is public and both files return 200; privacy cannot extend to the asset without deleting it"
+ },
+ "options": [
+  {
+   "id": 1,
+   "name": "no insert; private record only",
+   "exposure": "none new",
+   "reversible": "delete one file",
+   "recommended": true
+  },
+  {
+   "id": 2,
+   "name": "re-insert every field as above, status approved, exclusion kept",
+   "exposure": "readable through the public REST API; off every site surface",
+   "reversible": "delete the row"
+  },
+  {
+   "id": 3,
+   "name": "re-insert as status pending, exclusion kept",
+   "exposure": "same REST exposure; adds a fake approval state and shows in the admin panel",
+   "reversible": "delete the row",
+   "note": "buys no privacy over option 2"
+  },
+  {
+   "id": 4,
+   "name": "point-in-time recovery of the whole project",
+   "exposure": "n/a",
+   "reversible": "no",
+   "note": "disproportionate for one row; ruled out"
+  }
+ ]
+}
