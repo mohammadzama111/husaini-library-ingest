@@ -367,5 +367,14 @@
   "file": null,
   "size": null,
   "action": "skip"
+ },
+ {
+  "id": "tahir-ul-qadri-sunni-nahi",
+  "title": "Tahir Ul Qadri Sunni Nahi،ڈاکٹر طاہر القادری سنی نہیں",
+  "creator": "mufti akhtar raza khan azhari,تاج الشریعہ مفتی اختر رضا خان قادری ازھری",
+  "why": "deny-list",
+  "file": null,
+  "size": null,
+  "action": "skip"
  }
 ]
