@@ -1,14 +1,14 @@
 {
- "time": "2026-12-18 03:28 UTC",
+ "time": "2026-12-18 09:41 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 1750 books (previous 1653); public columns only, no emails",
+   "summary": "backup: saved 1750 books (previous 1750); public columns only, no emails",
    "error": ""
   },
   "health": {
-   "ok": true,
-   "summary": "health: OK",
+   "ok": false,
+   "summary": "health: PROBLEM canonical shelf 1713 is 37 rows behind the table 1750",
    "error": ""
   },
   "library": {
