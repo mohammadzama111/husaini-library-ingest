@@ -2,9 +2,11 @@
  "_note": "Plug-in job slots. Every job is OFF until main says go. Global rules: max 1-2 posts/day per account, no bulk follow/like/comment, one account per session, stop on any challenge, approve-before-post, no cloud-browser logins without user approval.",
  "jobs": {
   "library_ingest": {
-   "enabled": true,
+   "_note": "OFF from 18 Dec 2026 (main's decision, option A): the upload agent's own run is the single pipeline that feeds the library. Kept here so the job folder and its review queue stay readable; a second feeder sharing a title-only duplicate guard is how the same file ends up on the shelf twice under two ids.",
+   "enabled": false,
    "login": false,
-   "owner": "library agent"
+   "owner": "library agent",
+   "retired": "2026-12-18"
   },
   "youtube": {
    "enabled": false,
