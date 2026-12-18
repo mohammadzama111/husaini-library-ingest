@@ -1,9 +1,9 @@
 {
- "time": "2026-12-17 09:56 UTC",
+ "time": "2026-12-18 03:28 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 1653 books (previous 1594); public columns only, no emails",
+   "summary": "backup: saved 1750 books (previous 1653); public columns only, no emails",
    "error": ""
   },
   "health": {
@@ -13,7 +13,7 @@
   },
   "library": {
    "ok": true,
-   "summary": "stats {'PUBLISH': 0, 'REVIEW': 0, 'SKIP': 1, 'DUP': 14} published 0 review_queue 159",
+   "summary": "off",
    "error": ""
   },
   "publish_ids": {
@@ -28,7 +28,7 @@
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 1653 books, 50 added in last 24h, 159 waiting in review queue",
+   "summary": "summary: library 1750 books, 50 added in last 24h, 159 waiting in review queue",
    "error": ""
   },
   "youtube": {

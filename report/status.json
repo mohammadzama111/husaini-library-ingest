@@ -1,5 +1,5 @@
 {
- "last_run_utc": "2026-12-17 09:56 UTC",
+ "last_run_utc": "2026-12-18 03:28 UTC",
  "all_ok": true,
  "jobs": {
   "backup": "ok",
@@ -11,7 +11,7 @@
   "youtube": "ok"
  },
  "registry": {
-  "library_ingest": true,
+  "library_ingest": false,
   "youtube": false,
   "instagram": false,
   "facebook_page": false,
