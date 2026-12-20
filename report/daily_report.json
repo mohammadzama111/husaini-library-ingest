@@ -1,14 +1,14 @@
 {
- "time": "2026-12-19 09:17 UTC",
+ "time": "2026-12-20 09:27 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 1810 books (previous 1750); public columns only, no emails",
+   "summary": "backup: saved 1897 books (previous 1810); public columns only, no emails",
    "error": ""
   },
   "health": {
    "ok": false,
-   "summary": "health: PROBLEM canonical shelf 1759 is 51 rows behind the table 1810",
+   "summary": "health: PROBLEM canonical shelf 1846 is 51 rows behind the table 1897",
    "error": ""
   },
   "library": {
@@ -28,7 +28,7 @@
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 1810 books, 50 added in last 24h, 159 waiting in review queue",
+   "summary": "summary: library 1897 books, 50 added in last 24h, 159 waiting in review queue",
    "error": ""
   },
   "youtube": {
