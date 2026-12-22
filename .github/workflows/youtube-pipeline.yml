@@ -20,6 +20,6 @@ jobs:
           python3 package_video.py "${{ inputs.script_file }}" video.mp4 "" > package.json
           python3 pipeline/caption.py package.json > caption.json
           python3 pipeline/thumbnail.py "${{ inputs.hook_a }}" "Hawale ke saath" "AHKAM SEEKHO" thumb "${{ inputs.hook_b }}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: package, path: "package.json caption.json thumb_*.png"}
   # upload: HELD. Add only after the user approves Google OAuth (tokens in GitHub secrets, never in files).
