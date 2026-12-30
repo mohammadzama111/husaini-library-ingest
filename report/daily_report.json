@@ -1,14 +1,14 @@
 {
- "time": "2026-12-23 10:10 UTC",
+ "time": "2026-12-30 03:29 UTC",
  "jobs": {
   "backup": {
    "ok": true,
-   "summary": "backup: saved 2131 books (previous 2034); public columns only, no emails",
+   "summary": "backup: saved 2424 books (previous 2131); public columns only, no emails",
    "error": ""
   },
   "health": {
    "ok": false,
-   "summary": "health: PROBLEM canonical shelf 2068 is 63 rows behind the table 2131",
+   "summary": "health: PROBLEM canonical shelf 2384 is 40 rows behind the table 2424",
    "error": ""
   },
   "library": {
@@ -28,7 +28,7 @@
   },
   "summary": {
    "ok": true,
-   "summary": "summary: library 2131 books, 50 added in last 24h, 159 waiting in review queue",
+   "summary": "summary: library 2424 books, 50 added in last 24h, 159 waiting in review queue",
    "error": ""
   },
   "youtube": {
