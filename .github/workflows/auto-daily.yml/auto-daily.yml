@@ -1,0 +1,55 @@
+# Zama automation - roz ka kaam, bina haath lagaye.
+#
+# Kyun GitHub Actions aur n8n nahi: n8n khud free hai (self-host, Sustainable Use Licence)
+# par uske free hosts par permanent disk nahi - restart par workflows ud jate hain, aur
+# n8n Cloud 20 euro/mahina hai. GitHub Actions public repo par free aur permanent hai.
+#
+# Har step apna kaam karta hai aur automation/reports me sach likhta hai. Ek step fail ho
+# to baaki chalte rehte hain (continue-on-error), aur aakhir me sab git me commit hota hai -
+# is liye "kis din kya hua" baad me bhi milta hai.
+#
+# Koi secret nahi: sirf public URLs. stale step ko GITHUB_TOKEN automatic milta hai.
+name: automation - roz ka kaam
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 1. uptime - har site zinda hai, aur uska stamp kitna purana
+        continue-on-error: true
+        run: python3 automation/scripts/zama_auto.py uptime
+      - name: 2. apk-drift - feed ka sha/size asli APK file se match karta hai
+        continue-on-error: true
+        run: python3 automation/scripts/zama_auto.py apk-drift
+      - name: 3. snapshot - registry ki dated copy (deployment history)
+        continue-on-error: true
+        run: python3 automation/scripts/zama_auto.py snapshot
+      - name: 4. stale - kaun se repo 7 din se nahi chhue
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 automation/scripts/zama_auto.py stale
+      - name: 5. links - sitemap ke saare URL zinda hain
+        continue-on-error: true
+        run: python3 automation/scripts/zama_auto.py links
+      - name: 6. digest - sab ka ek markdown report
+        continue-on-error: true
+        run: python3 automation/scripts/zama_auto.py digest
+      - name: Nateeja git me commit karo
+        if: always()
+        run: |
+          git config user.name "zama-automation"
+          git config user.email "143675301+mohammadzama111@users.noreply.github.com"
+          git add automation/reports automation/snapshots
+          git diff --cached --quiet || git commit -m "automation: roz ka kaam $(date -u +%FT%TZ)"
+          git push
