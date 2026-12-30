@@ -1,0 +1,27 @@
+{
+ "checked_at": "2026-12-30T12:15:24+00:00",
+ "sitemaps": 4,
+ "broken": 0,
+ "rows": [
+  {
+   "sitemap": "https://zamaos.vercel.app/sitemap.xml",
+   "state": "ok",
+   "urls": 4
+  },
+  {
+   "sitemap": "https://ustad-e-sheri.vercel.app/sitemap.xml",
+   "state": "ok",
+   "urls": 4
+  },
+  {
+   "sitemap": "https://zama-work-hub.vercel.app/sitemap.xml",
+   "state": "bad_xml",
+   "urls": 0
+  },
+  {
+   "sitemap": "https://zama-studio.vercel.app/sitemap.xml",
+   "state": "sitemap_401",
+   "urls": 0
+  }
+ ]
+}

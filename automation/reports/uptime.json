@@ -1,0 +1,106 @@
+{
+ "checked_at": "2026-12-30T12:15:07+00:00",
+ "sites": 11,
+ "down": 0,
+ "rows": [
+  {
+   "name": "Zama Work Hub",
+   "page": "https://zama-work-hub.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 7.5,
+   "ok": true
+  },
+  {
+   "name": "Zama Core",
+   "page": "https://zama-core.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 10.4,
+   "ok": true
+  },
+  {
+   "name": "Zama Studio",
+   "page": "https://zama-studio.vercel.app",
+   "status": 401,
+   "state": "gated",
+   "stamp_status": 200,
+   "age_h": 7.9,
+   "ok": true
+  },
+  {
+   "name": "Zama OS",
+   "page": "https://zamaos.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 7.2,
+   "ok": true
+  },
+  {
+   "name": "Ustad-e-Shayari",
+   "page": "https://ustad-e-sheri.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 9.1,
+   "ok": true
+  },
+  {
+   "name": "Zama Assistant",
+   "page": "https://zama-assistant.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 30.0,
+   "ok": true
+  },
+  {
+   "name": "Jarvis",
+   "page": "https://jarvis-sigma-lac.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 4.2,
+   "ok": true
+  },
+  {
+   "name": "Shia Books library",
+   "page": "https://zama-shai-book-library.edgeone.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 10.5,
+   "ok": true
+  },
+  {
+   "name": "Street Empire",
+   "page": "https://zamacity.vercel.app/street-empire.html",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": null,
+   "ok": true
+  },
+  {
+   "name": "Zama Share",
+   "page": "https://zama-share.vercel.app",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": 147.5,
+   "ok": true
+  },
+  {
+   "name": "MZ Player (web)",
+   "page": "https://zama-direct-dl.onrender.com",
+   "status": 200,
+   "state": "ok",
+   "stamp_status": 200,
+   "age_h": null,
+   "ok": true
+  }
+ ]
+}

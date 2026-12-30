@@ -1,0 +1,100 @@
+{
+ "checked_at": "2026-12-30T12:15:11+00:00",
+ "feeds": 9,
+ "problems": 0,
+ "rows": [
+  {
+   "feed": "https://zama-work-hub.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.1.1",
+   "feed_sha": "0a7c681722940b9d",
+   "size": 148341,
+   "apk_status": 200,
+   "apk_sha": "0a7c681722940b9d",
+   "apk_size": 148341,
+   "state": "match"
+  },
+  {
+   "feed": "https://zama-core.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.0.0",
+   "feed_sha": "2995f6b13f1a4d0a",
+   "size": 70517,
+   "apk_status": 200,
+   "apk_sha": "2995f6b13f1a4d0a",
+   "apk_size": 70517,
+   "state": "match"
+  },
+  {
+   "feed": "https://zamaos.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.5",
+   "feed_sha": "0d09ae01f87b3f3e",
+   "size": 858847,
+   "apk_status": 200,
+   "apk_sha": "0d09ae01f87b3f3e",
+   "apk_size": 858847,
+   "state": "match"
+  },
+  {
+   "feed": "https://ustad-e-sheri.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.0.0",
+   "feed_sha": "1221622b3e1bbca4",
+   "size": 50037,
+   "apk_status": 200,
+   "apk_sha": "1221622b3e1bbca4",
+   "apk_size": 50037,
+   "state": "match"
+  },
+  {
+   "feed": "https://zama-assistant.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.1",
+   "feed_sha": "756822f10eea1d1c",
+   "size": 3008212,
+   "apk_status": 200,
+   "apk_sha": "756822f10eea1d1c",
+   "apk_size": 3008212,
+   "state": "match"
+  },
+  {
+   "feed": "https://jarvis-sigma-lac.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "1.0.7",
+   "feed_sha": "fcccf5edd0a0ff14",
+   "size": 19853991,
+   "apk_status": 200,
+   "apk_sha": "fcccf5edd0a0ff14",
+   "apk_size": 19853991,
+   "state": "match"
+  },
+  {
+   "feed": "https://zamacity.vercel.app/apk/version.json",
+   "feed_status": 200,
+   "version": "0.2.28-armv7",
+   "feed_sha": "37e5d46894eb6848",
+   "size": 160461897,
+   "apk_status": 200,
+   "apk_sha": "37e5d46894eb6848",
+   "apk_size": 160461897,
+   "state": "match"
+  },
+  {
+   "feed": "https://zama-share.vercel.app/app/version.json",
+   "feed_status": 200,
+   "version": "0.7.4",
+   "feed_sha": "5a6d83644e4421e0",
+   "size": 27492738,
+   "apk_status": 200,
+   "apk_sha": "5a6d83644e4421e0",
+   "apk_size": 27492738,
+   "state": "match"
+  },
+  {
+   "feed": "https://zama-studio.vercel.app/app/version.json",
+   "feed_status": 404,
+   "state": "no_feed"
+  }
+ ]
+}

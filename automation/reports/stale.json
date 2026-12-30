@@ -1,0 +1,116 @@
+{
+ "checked_at": "2026-12-30T12:15:32+00:00",
+ "window_days": 7,
+ "repos": [
+  {
+   "repo": "zama-core",
+   "pushed_at": "2026-12-28T09:50:07Z",
+   "private": false,
+   "age_days": 2.1
+  },
+  {
+   "repo": "street-empire",
+   "pushed_at": "2026-12-28T16:10:57Z",
+   "private": false,
+   "age_days": 1.8
+  },
+  {
+   "repo": "zama-ai",
+   "pushed_at": "2026-12-29T06:17:36Z",
+   "private": false,
+   "age_days": 1.2
+  },
+  {
+   "repo": "zama-edit-source",
+   "pushed_at": "2026-12-29T12:34:30Z",
+   "private": false,
+   "age_days": 1.0
+  },
+  {
+   "repo": "husaini-library-ingest",
+   "pushed_at": "2026-12-30T03:46:32Z",
+   "private": false,
+   "age_days": 0.4
+  },
+  {
+   "repo": "zama-work-hub",
+   "pushed_at": "2026-12-30T04:43:55Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zama-studio",
+   "pushed_at": "2026-12-30T04:18:50Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zama-assistant-app",
+   "pushed_at": "2026-12-30T04:35:14Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zama-idea",
+   "pushed_at": "2026-12-30T06:06:28Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zama-tools",
+   "pushed_at": "2026-12-30T04:59:14Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "lightkhel",
+   "pushed_at": "2026-12-30T05:55:57Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "rickshaw-run",
+   "pushed_at": "2026-12-30T04:11:13Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zamaos",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "ustad-e-shayari",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "jarvis",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "zamacity",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "zama-share",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "majlis-card-maker",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "zama-archive",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "zama-backup",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "repo": "zama-direct-dl",
+   "pushed_at": "2026-12-30T12:10:52Z",
+   "private": false,
+   "age_days": 0.0
+  }
+ ]
+}

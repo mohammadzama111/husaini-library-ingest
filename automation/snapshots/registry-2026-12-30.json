@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-30T12:15:23.624Z",
+ "counts": {
+  "ok": 11,
+  "stamp_invalid": 0,
+  "unreachable": 0
+ },
+ "freshness_counts": {
+  "stamp": 9,
+  "fresh": 0,
+  "late": 2,
+  "drift": 0,
+  "no_entry": 0,
+  "unknown": 0
+ },
+ "rows": [
+  {
+   "site": "jarvis",
+   "name": "Jarvis",
+   "sha": "a6fc69da5977",
+   "last_deploy_at": "2026-12-30T08:05:11.904Z",
+   "status": "ok"
+  },
+  {
+   "site": "zama-work-hub",
+   "name": "Zama Work Hub",
+   "sha": "3df732cd9ce0",
+   "last_deploy_at": "2026-12-30T04:44:01Z",
+   "status": "ok"
+  },
+  {
+   "site": "zama-core",
+   "name": "Zama Core",
+   "sha": "389eae68d153",
+   "last_deploy_at": "2026-12-30T01:51:00Z",
+   "status": "ok"
+  },
+  {
+   "site": "zama-share",
+   "name": "Zama Share",
+   "sha": "5a6d83644e44",
+   "last_deploy_at": null,
+   "status": "ok"
+  },
+  {
+   "site": "zama-studio",
+   "name": "Zama Studio",
+   "sha": "312d8c1b1f83",
+   "last_deploy_at": "2026-12-30T04:18:56Z",
+   "status": "ok"
+  },
+  {
+   "site": "zama-assistant",
+   "name": "Zama Assistant",
+   "sha": "8380b2e",
+   "last_deploy_at": "2026-12-29T06:13:53Z",
+   "status": "ok"
+  },
+  {
+   "site": "ustad-e-sheri",
+   "name": "Ustad-e-Shayari",
+   "sha": "786e510c3e30",
+   "last_deploy_at": "2026-12-30T03:09:45Z",
+   "status": "ok"
+  },
+  {
+   "site": "street-empire",
+   "name": "Street Empire",
+   "sha": "37e5d46894eb",
+   "last_deploy_at": null,
+   "status": "ok"
+  },
+  {
+   "site": "husaini-library",
+   "name": "Shia Books library",
+   "sha": "99729b760ef1",
+   "last_deploy_at": "2026-12-30T01:42:12Z",
+   "status": "ok"
+  },
+  {
+   "site": "ibs3d",
+   "name": "IBS3D web",
+   "sha": "6afbfa1f6e17",
+   "last_deploy_at": "2026-12-28T04:05:10Z",
+   "status": "ok"
+  },
+  {
+   "site": "zama-ai",
+   "name": "Zama AI",
+   "sha": "e7c6e97571cb",
+   "last_deploy_at": "2026-12-27T15:53:00Z",
+   "status": "ok"
+  }
+ ]
+}
