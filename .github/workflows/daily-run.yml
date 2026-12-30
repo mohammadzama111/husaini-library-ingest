@@ -1,3 +1,7 @@
+# OFF ON PURPOSE (30 Dec 2026). Ingest has been disabled since 18 Dec 2026
+# (single-pipeline decision: the upload agent's own run feeds the library), so this
+# workflow has no staged ids to publish. The shelf-vs-table check now runs in the
+# library agent's own run. Do not re-enable expecting this to publish anything.
 name: daily-run
 on:
   schedule:
