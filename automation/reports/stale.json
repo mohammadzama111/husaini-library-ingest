@@ -1,72 +1,78 @@
 {
- "checked_at": "2026-12-30T12:18:51+00:00",
+ "checked_at": "2026-12-31T12:04:39+00:00",
  "window_days": 7,
  "repos": [
-  {
-   "repo": "zama-core",
-   "pushed_at": "2026-12-28T09:50:07Z",
-   "private": false,
-   "age_days": 2.1
-  },
   {
    "repo": "street-empire",
    "pushed_at": "2026-12-28T16:10:57Z",
    "private": false,
-   "age_days": 1.8
+   "age_days": 2.8
   },
   {
    "repo": "zama-ai",
    "pushed_at": "2026-12-29T06:17:36Z",
    "private": false,
-   "age_days": 1.3
-  },
-  {
-   "repo": "zama-edit-source",
-   "pushed_at": "2026-12-29T12:34:30Z",
-   "private": false,
-   "age_days": 1.0
-  },
-  {
-   "repo": "zama-work-hub",
-   "pushed_at": "2026-12-30T04:43:55Z",
-   "private": false,
-   "age_days": 0.3
-  },
-  {
-   "repo": "zama-studio",
-   "pushed_at": "2026-12-30T04:18:50Z",
-   "private": false,
-   "age_days": 0.3
-  },
-  {
-   "repo": "zama-assistant-app",
-   "pushed_at": "2026-12-30T04:35:14Z",
-   "private": false,
-   "age_days": 0.3
-  },
-  {
-   "repo": "zama-idea",
-   "pushed_at": "2026-12-30T06:06:28Z",
-   "private": false,
-   "age_days": 0.3
-  },
-  {
-   "repo": "zama-tools",
-   "pushed_at": "2026-12-30T04:59:14Z",
-   "private": false,
-   "age_days": 0.3
+   "age_days": 2.2
   },
   {
    "repo": "lightkhel",
    "pushed_at": "2026-12-30T05:55:57Z",
    "private": false,
-   "age_days": 0.3
+   "age_days": 1.3
   },
   {
    "repo": "rickshaw-run",
    "pushed_at": "2026-12-30T04:11:13Z",
    "private": false,
+   "age_days": 1.3
+  },
+  {
+   "repo": "husaini-library-ingest",
+   "pushed_at": "2026-12-30T12:18:54Z",
+   "private": false,
+   "age_days": 1.0
+  },
+  {
+   "repo": "zama-direct-dl",
+   "pushed_at": "2026-12-31T00:52:19Z",
+   "private": false,
+   "age_days": 0.5
+  },
+  {
+   "repo": "zama-core",
+   "pushed_at": "2026-12-31T05:53:49Z",
+   "private": false,
    "age_days": 0.3
+  },
+  {
+   "repo": "zama-tools",
+   "pushed_at": "2026-12-31T04:53:16Z",
+   "private": false,
+   "age_days": 0.3
+  },
+  {
+   "repo": "zama-studio",
+   "pushed_at": "2026-12-31T06:40:00Z",
+   "private": false,
+   "age_days": 0.2
+  },
+  {
+   "repo": "zama-idea",
+   "pushed_at": "2026-12-31T06:05:40Z",
+   "private": false,
+   "age_days": 0.2
+  },
+  {
+   "repo": "zama-edit-source",
+   "pushed_at": "2026-12-31T06:15:43Z",
+   "private": false,
+   "age_days": 0.2
+  },
+  {
+   "repo": "zama-work-hub",
+   "pushed_at": "2026-12-31T08:42:42Z",
+   "private": false,
+   "age_days": 0.1
   },
   {
    "repo": "zamaos",
@@ -89,8 +95,8 @@
    "error": "HTTP Error 404: Not Found"
   },
   {
-   "repo": "husaini-library-ingest",
-   "pushed_at": "2026-12-30T12:18:13Z",
+   "repo": "zama-assistant-app",
+   "pushed_at": "2026-12-31T11:08:56Z",
    "private": false,
    "age_days": 0.0
   },
@@ -105,12 +111,6 @@
   {
    "repo": "zama-backup",
    "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "repo": "zama-direct-dl",
-   "pushed_at": "2026-12-30T12:10:52Z",
-   "private": false,
-   "age_days": 0.0
   }
  ]
 }

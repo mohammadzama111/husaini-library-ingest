@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T12:18:45+00:00",
+ "checked_at": "2026-12-31T12:04:27+00:00",
  "feeds": 9,
  "problems": 0,
  "rows": [
@@ -93,8 +93,14 @@
   },
   {
    "feed": "https://zama-studio.vercel.app/app/version.json",
-   "feed_status": 404,
-   "state": "no_feed"
+   "feed_status": 200,
+   "version": "1.1.1",
+   "feed_sha": "d4206e3a65f542de",
+   "size": 58229,
+   "apk_status": 200,
+   "apk_sha": "d4206e3a65f542de",
+   "apk_size": 58229,
+   "state": "match"
   }
  ]
 }
