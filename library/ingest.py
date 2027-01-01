@@ -25,7 +25,12 @@ ALLOW = [  # regex, classical authors / works only; everything else goes to revi
 BROAD = ['مناقب']  # generic manaqib mention alone is not enough to auto-publish
 BROAD_LATIN = re.compile(r'\bmanaqib\b')
 DENY = [  # skip: sunni, occult, school/modern, polemics, unclear
- 'sunni','سنی','deobandi','دیوبند','barelvi','wahabi','salafi','hanafi','bukhari','muslim sharif','tirmidhi','abu dawood','ibn kathir','ibn taymiyyah',
+ 'sunni','سنی','deobandi','دیوبند','barelvi','بریلوی','بریلوى','wahabi','salafi','hanafi','bukhari','muslim sharif','tirmidhi','abu dawood','ibn kathir','ibn taymiyyah',
+ # Urdu imprints and author names, added 1 Jan 2027: a Barelvi risala (Ahmad Raza Khan, 'فاضل بریلوی')
+ # reached the shelf because DENY carried only the Latin 'barelvi'. A title in Urdu script has to be
+ # matched in Urdu script.
+ 'احمد رضا خان','رضا خان','قادری','برکاتی','بندیالوی','سیفی','چشتی','مجددی','نعیمی','مصباحی','رضوی بریلوی',
+ 'اہل سنت','اہلسنت','غیر مقلد','اہل حدیث','اہلحدیث','خلفائے راشدین','عشرہ مبشرہ','اعلیٰ حضرت','مکتبہ حامدیہ',
  'rawafiz','روافض','shaikhain','شیخین','afzali','افضلیت','radd','mazhab e haq','nasibi','ناصبی','takfir','tabarra',
  'jadu','jaadu','taweez','amliyat','black magic','ilm e jafar','numerology','horoscope','jantri','جنتری',
  'school','class ','textbook','guide book','past paper','mcq','ncert','novel','afsana','shayari','ghazal','imran series','romantic',
