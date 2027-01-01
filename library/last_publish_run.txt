@@ -1,7 +1,11 @@
-reviewed publish: run 5, 36 id(s) staged, batch 12, dry_run=1, max_mb=200
+reviewed publish: run 7, 36 id(s) staged, batch 8, dry_run=0, max_mb=200
 DUP   ya-ali-madad-by-anwar-ali-najafi-taha-alvi_202502 | Ya Ali Madad By Anwar Ali Najafi Taha Alvi
 DUP   imam-jafar-on-politics | امام جعفر الصادق (ع) کے سیاسی نظریات
-WOULD urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini | Urdu 1000 Aayat Imam Ali Ki Shan Me ایک ہزار آیات علی علیہ السلام کی شان میں # By Syed Hashim Bahraini | Urdu- 1000 Aayat Imam Ali ki shan me ایک ہزار آیات علی علیہ السلام کی شان میں #- by Syed Hashim Bahraini.pdf | 886616 bytes
+Syntax Error: Couldn't find trailer dictionary
+Syntax Error: Couldn't find trailer dictionary
+Syntax Error: Couldn't read xref table
+publish failed urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini CalledProcessError
+FAIL  urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini | Urdu 1000 Aayat Imam Ali Ki Shan Me ایک ہزار آیات علی علیہ السلام کی شان میں # By Syed Hashim Bahraini
 DUP   maulana-zainul-abideen | مولانا زین العابدین کی 1985ء میں عقائد پر ایک تحریر -- Maulana Zainul Abideen's 1985 write-up on creeds
 DUP   ziyarat-e-madina-munawwara | Ziyarat E Madina Munawwara
 DUP   sayyidzadi | سیدزادی اور غیرسید کا نکاح
@@ -10,5 +14,838 @@ DUP   analysis-of-ayauttallah-khoei-views-on-alteration-in-quran | Analysis Of A
 DUP   nahajul-haya-jild-1 | Nahjul-haya
 DUP   islami-aur-shiyee-eidain | Islami Aur Shiyee Eidain,اسلامی اور سیعی عیدیں
 DUP   14veen-sadi-kia-aik-azeem-shakhsiyat | 14veen Sadi Kia Aik Azeem Shakhsiyat ،چودھویں صدی کی ایک عظیم شخصیت
-WOULD iman-abi-talib-akabireen-e-ahle-sunnat-ki-nazar-main | Iman Abi Talib Akabireen E Ahle Sunnat Ki Nazar Main Urdu | Iman Abi Talib Akabireen e Ahle sunnat ki nazar main.pdf | 7869273 bytes
-published 0 of 12 (10 skipped)
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...a4987b36/a158a4987b36.pdf:   7%|▋         |  552kB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf:   7%|▋         |  552kB / 7.87MB            [A[AProcessing Files (0 / 1)      :   7%|▋         |  552kB / 7.87MB, 54.0kB/s  
+New Data Upload               :   7%|▋         |  552kB / 7.87MB, 54.0kB/s  [A
+
+  ...a4987b36/a158a4987b36.pdf:   7%|▋         |  552kB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf:   7%|▋         |  552kB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf:  28%|██▊       | 2.21MB / 7.87MB            [A[AProcessing Files (0 / 1)      :  28%|██▊       | 2.21MB / 7.87MB,  213kB/s  
+New Data Upload               :  28%|██▊       | 2.21MB / 7.87MB,  213kB/s  [A
+
+  ...a4987b36/a158a4987b36.pdf:  63%|██████▎   | 4.97MB / 7.87MB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   | 4.97MB / 7.87MB,  478kB/s  
+New Data Upload               :  63%|██████▎   | 4.97MB / 7.87MB,  478kB/s  [A
+
+  ...a4987b36/a158a4987b36.pdf:  84%|████████▍ | 6.62MB / 7.87MB            [A[AProcessing Files (0 / 1)      :  84%|████████▍ | 6.62MB / 7.87MB,  634kB/s  
+New Data Upload               :  84%|████████▍ | 6.62MB / 7.87MB,  634kB/s  [A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 7.87MB / 7.87MB,  747kB/s  
+New Data Upload               : 100%|█████████▉| 7.87MB / 7.87MB,  747kB/s  [A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|█████████▉| 7.87MB / 7.87MB            [A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|██████████| 7.87MB / 7.87MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 7.87MB / 7.87MB,  699kB/s  
+New Data Upload               : 100%|██████████| 7.87MB / 7.87MB,  699kB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|██████████| 7.87MB / 7.87MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...a4987b36/a158a4987b36.pdf: 100%|██████████| 7.87MB / 7.87MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 7.87MB / 7.87MB,  691kB/s  
+New Data Upload               : 100%|██████████| 7.87MB / 7.87MB,  691kB/s  
+Validating                    : ██████████| 100%            
+  ...a4987b36/a158a4987b36.pdf: 100%|██████████| 7.87MB / 7.87MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 43.7kB / 43.7kB, 4.28kB/s  
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 43.7kB / 43.7kB, 3.77kB/s  
+New Data Upload               : |          |  0.00B /  0.00B,  0.00B/s  
+Validating                    : ██████████| 100%            
+  ...a4987b36/a158a4987b36.jpg: 100%|██████████| 43.7kB / 43.7kB            
+published a158a4987b36 Iman Abi Talib Akabireen E Ahle Sunnat Ki Nazar Main Urdu
+OK    iman-abi-talib-akabireen-e-ahle-sunnat-ki-nazar-main | Iman Abi Talib Akabireen E Ahle Sunnat Ki Nazar Main Urdu
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...08ae888b/a08e08ae888b.pdf:   6%|▋         |  525kB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf:   6%|▋         |  525kB / 8.17MB            [A[AProcessing Files (0 / 1)      :   6%|▋         |  525kB / 8.17MB, 51.5kB/s  
+New Data Upload               :   6%|▋         |  525kB / 8.17MB, 51.5kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf:   6%|▋         |  525kB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf:   6%|▋         |  525kB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf:  19%|█▉        | 1.57MB / 8.17MB            [A[AProcessing Files (0 / 1)      :  19%|█▉        | 1.57MB / 8.17MB,  152kB/s  
+New Data Upload               :  19%|█▉        | 1.57MB / 8.17MB,  152kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf:  45%|████▍     | 3.67MB / 8.17MB            [A[AProcessing Files (0 / 1)      :  45%|████▍     | 3.67MB / 8.17MB,  354kB/s  
+New Data Upload               :  45%|████▍     | 3.67MB / 8.17MB,  354kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf:  58%|█████▊    | 4.72MB / 8.17MB            [A[AProcessing Files (0 / 1)      :  58%|█████▊    | 4.72MB / 8.17MB,  452kB/s  
+New Data Upload               :  58%|█████▊    | 4.72MB / 8.17MB,  452kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf:  83%|████████▎ | 6.82MB / 8.17MB            [A[AProcessing Files (0 / 1)      :  83%|████████▎ | 6.82MB / 8.17MB,  651kB/s  
+New Data Upload               :  83%|████████▎ | 6.82MB / 8.17MB,  651kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 8.17MB / 8.17MB,  774kB/s  
+New Data Upload               : 100%|█████████▉| 8.17MB / 8.17MB,  774kB/s  [A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|█████████▉| 8.17MB / 8.17MB            [A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|██████████| 8.17MB / 8.17MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 8.17MB / 8.17MB,  724kB/s  
+New Data Upload               : 100%|██████████| 8.17MB / 8.17MB,  724kB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|██████████| 8.17MB / 8.17MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...08ae888b/a08e08ae888b.pdf: 100%|██████████| 8.17MB / 8.17MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 8.17MB / 8.17MB,  713kB/s  
+New Data Upload               : 100%|██████████| 8.17MB / 8.17MB,  713kB/s  
+Validating                    : ██████████| 100%            
+  ...08ae888b/a08e08ae888b.pdf: 100%|██████████| 8.17MB / 8.17MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 33.9kB / 33.9kB, 3.34kB/s  
+New Data Upload               : 100%|██████████| 33.9kB / 33.9kB, 3.34kB/s  [A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 33.9kB / 33.9kB, 3.15kB/s  
+New Data Upload               : 100%|██████████| 33.9kB / 33.9kB, 3.15kB/s  
+Validating                    : ██████████| 100%            
+  ...08ae888b/a08e08ae888b.jpg: 100%|██████████| 33.9kB / 33.9kB            
+published a08e08ae888b Ahlaibait
+OK    ahlaibait-a.s | Ahlaibait
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...9c0a1759/a0209c0a1759.pdf:   6%|▌         |  524kB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf:   6%|▌         |  524kB / 9.10MB            [A[AProcessing Files (0 / 1)      :   6%|▌         |  524kB / 9.10MB, 51.5kB/s  
+New Data Upload               :   6%|▌         |  524kB / 9.10MB, 51.5kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf:   6%|▌         |  524kB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf:  12%|█▏        | 1.05MB / 9.10MB            [A[AProcessing Files (0 / 1)      :  12%|█▏        | 1.05MB / 9.10MB,  102kB/s  
+New Data Upload               :  12%|█▏        | 1.05MB / 9.10MB,  102kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf:  23%|██▎       | 2.10MB / 9.10MB            [A[AProcessing Files (0 / 1)      :  23%|██▎       | 2.10MB / 9.10MB,  203kB/s  
+New Data Upload               :  23%|██▎       | 2.10MB / 9.10MB,  203kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf:  46%|████▌     | 4.20MB / 9.10MB            [A[AProcessing Files (0 / 1)      :  46%|████▌     | 4.20MB / 9.10MB,  404kB/s  
+New Data Upload               :  46%|████▌     | 4.20MB / 9.10MB,  404kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf:  86%|████████▋ | 7.87MB / 9.10MB            [A[AProcessing Files (0 / 1)      :  86%|████████▋ | 7.87MB / 9.10MB,  756kB/s  
+New Data Upload               :  86%|████████▋ | 7.87MB / 9.10MB,  756kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 9.10MB / 9.10MB,  867kB/s  
+New Data Upload               : 100%|█████████▉| 9.10MB / 9.10MB,  867kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|█████████▉| 9.10MB / 9.10MB            [A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|██████████| 9.10MB / 9.10MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 9.10MB / 9.10MB,  818kB/s  
+New Data Upload               : 100%|██████████| 9.10MB / 9.10MB,  818kB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|██████████| 9.10MB / 9.10MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...9c0a1759/a0209c0a1759.pdf: 100%|██████████| 9.10MB / 9.10MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 9.10MB / 9.10MB,  808kB/s  
+New Data Upload               : 100%|██████████| 9.10MB / 9.10MB,  808kB/s  
+Validating                    : ██████████| 100%            
+  ...9c0a1759/a0209c0a1759.pdf: 100%|██████████| 9.10MB / 9.10MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 41.1kB / 41.1kB, 4.04kB/s  
+New Data Upload               : 100%|██████████| 41.1kB / 41.1kB, 4.04kB/s  [A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 41.1kB / 41.1kB, 3.82kB/s  
+New Data Upload               : 100%|██████████| 41.1kB / 41.1kB, 3.82kB/s  
+Validating                    : ██████████| 100%            
+  ...9c0a1759/a0209c0a1759.jpg: 100%|██████████| 41.1kB / 41.1kB            
+published a0209c0a1759 Bagh E Fidak ، باغ فدک
+OK    bagh-e-fidak_202402 | Bagh E Fidak ، باغ فدک
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...037c92b7/a51f037c92b7.pdf:   5%|▌         |  524kB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf:   5%|▌         |  524kB / 9.53MB            [A[AProcessing Files (0 / 1)      :   5%|▌         |  524kB / 9.53MB, 51.5kB/s  
+New Data Upload               :   5%|▌         |  524kB / 9.53MB, 51.5kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf:   5%|▌         |  524kB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf:  11%|█         | 1.05MB / 9.53MB            [A[AProcessing Files (0 / 1)      :  11%|█         | 1.05MB / 9.53MB,  102kB/s  
+New Data Upload               :  11%|█         | 1.05MB / 9.53MB,  102kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf:  27%|██▋       | 2.62MB / 9.53MB            [A[AProcessing Files (0 / 1)      :  27%|██▋       | 2.62MB / 9.53MB,  254kB/s  
+New Data Upload               :  27%|██▋       | 2.62MB / 9.53MB,  254kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf:  60%|██████    | 5.77MB / 9.53MB            [A[AProcessing Files (0 / 1)      :  60%|██████    | 5.77MB / 9.53MB,  557kB/s  
+New Data Upload               :  60%|██████    | 5.77MB / 9.53MB,  557kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf:  77%|███████▋  | 7.34MB / 9.53MB            [A[AProcessing Files (0 / 1)      :  77%|███████▋  | 7.34MB / 9.53MB,  704kB/s  
+New Data Upload               :  77%|███████▋  | 7.34MB / 9.53MB,  704kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 9.53MB / 9.53MB,  909kB/s  
+New Data Upload               : 100%|█████████▉| 9.53MB / 9.53MB,  909kB/s  [A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|█████████▉| 9.53MB / 9.53MB            [A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 9.53MB / 9.53MB,  857kB/s  
+New Data Upload               : 100%|██████████| 9.53MB / 9.53MB,  857kB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 9.53MB / 9.53MB,  833kB/s  
+New Data Upload               : 100%|██████████| 9.53MB / 9.53MB,  833kB/s  
+Validating                    : ██████████| 100%            
+  ...037c92b7/a51f037c92b7.pdf: 100%|██████████| 9.53MB / 9.53MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 39.5kB / 39.5kB, 3.87kB/s  
+New Data Upload               : 100%|██████████| 39.5kB / 39.5kB, 3.87kB/s  [A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 39.5kB / 39.5kB, 3.70kB/s  
+New Data Upload               : 100%|██████████| 39.5kB / 39.5kB, 3.70kB/s  
+Validating                    : ██████████| 100%            
+  ...037c92b7/a51f037c92b7.jpg: 100%|██████████| 39.5kB / 39.5kB            
+published a51f037c92b7 Al Hujjat Ul Baligha ,الحجۃ البالغہ
+OK    al-hujjat-ul-baligha | Al Hujjat Ul Baligha ,الحجۃ البالغہ
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...135d6b3a/a040135d6b3a.pdf:   5%|▍         |  579kB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf:   5%|▍         |  579kB / 12.6MB            [A[AProcessing Files (0 / 1)      :   5%|▍         |  579kB / 12.6MB, 56.9kB/s  
+New Data Upload               :   5%|▍         |  579kB / 12.6MB, 56.9kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf:   5%|▍         |  579kB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf:   5%|▍         |  579kB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf:   9%|▉         | 1.16MB / 12.6MB            [A[AProcessing Files (0 / 1)      :   9%|▉         | 1.16MB / 12.6MB,  112kB/s  
+New Data Upload               :   9%|▉         | 1.16MB / 12.6MB,  112kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf:  18%|█▊        | 2.32MB / 12.6MB            [A[AProcessing Files (0 / 1)      :  18%|█▊        | 2.32MB / 12.6MB,  223kB/s  
+New Data Upload               :  18%|█▊        | 2.32MB / 12.6MB,  223kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf:  46%|████▌     | 5.79MB / 12.6MB            [A[AProcessing Files (0 / 1)      :  46%|████▌     | 5.79MB / 12.6MB,  557kB/s  
+New Data Upload               :  46%|████▌     | 5.79MB / 12.6MB,  557kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf:  73%|███████▎  | 9.27MB / 12.6MB            [A[AProcessing Files (0 / 1)      :  73%|███████▎  | 9.27MB / 12.6MB,  887kB/s  
+New Data Upload               :  73%|███████▎  | 9.27MB / 12.6MB,  887kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf:  87%|████████▋ | 11.0MB / 12.6MB            [A[AProcessing Files (0 / 1)      :  87%|████████▋ | 11.0MB / 12.6MB, 1.05MB/s  
+New Data Upload               :  87%|████████▋ | 11.0MB / 12.6MB, 1.05MB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 12.6MB / 12.6MB, 1.19MB/s  
+New Data Upload               : 100%|█████████▉| 12.6MB / 12.6MB, 1.19MB/s  [A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|█████████▉| 12.6MB / 12.6MB            [A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|██████████| 12.6MB / 12.6MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 12.6MB / 12.6MB, 1.13MB/s  
+New Data Upload               : 100%|██████████| 12.6MB / 12.6MB, 1.13MB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|██████████| 12.6MB / 12.6MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|██████████| 12.6MB / 12.6MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...135d6b3a/a040135d6b3a.pdf: 100%|██████████| 12.6MB / 12.6MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 12.6MB / 12.6MB, 1.10MB/s  
+New Data Upload               : 100%|██████████| 12.6MB / 12.6MB, 1.10MB/s  
+Validating                    : ██████████| 100%            
+  ...135d6b3a/a040135d6b3a.pdf: 100%|██████████| 12.6MB / 12.6MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 24.1kB / 24.1kB, 2.37kB/s  
+New Data Upload               : 100%|██████████| 24.1kB / 24.1kB, 2.37kB/s  [A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 24.1kB / 24.1kB, 2.27kB/s  
+New Data Upload               : 100%|██████████| 24.1kB / 24.1kB, 2.27kB/s  
+Validating                    : ██████████| 100%            
+  ...135d6b3a/a040135d6b3a.jpg: 100%|██████████| 24.1kB / 24.1kB            
+published a040135d6b3a من لا یحضرہ الفقیہ ـ جلد 2
+OK    2_20230725_20230725_1523 | من لا یحضرہ الفقیہ ـ جلد 2
+DUP   four-daughters-shia-hadiths | رسول اللہ (ص) کی چار بیٹیاں: شیعہ روایات کی روشنی میں
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...89631ae0/adc189631ae0.pdf:   3%|▎         |  524kB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:   3%|▎         |  524kB / 15.3MB            [A[AProcessing Files (0 / 1)      :   3%|▎         |  524kB / 15.3MB, 51.5kB/s  
+New Data Upload               :   3%|▎         |  524kB / 15.3MB, 51.5kB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:   3%|▎         |  524kB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:   3%|▎         |  524kB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:   7%|▋         | 1.05MB / 15.3MB            [A[AProcessing Files (0 / 1)      :   7%|▋         | 1.05MB / 15.3MB,  101kB/s  
+New Data Upload               :   7%|▋         | 1.05MB / 15.3MB,  101kB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:   7%|▋         | 1.05MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:   7%|▋         | 1.05MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:   7%|▋         | 1.05MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf:  27%|██▋       | 4.19MB / 15.3MB            [A[AProcessing Files (0 / 1)      :  27%|██▋       | 4.19MB / 15.3MB,  400kB/s  
+New Data Upload               :  27%|██▋       | 4.19MB / 15.3MB,  400kB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:  38%|███▊      | 5.77MB / 15.3MB            [A[AProcessing Files (0 / 1)      :  38%|███▊      | 5.77MB / 15.3MB,  547kB/s  
+New Data Upload               :  38%|███▊      | 5.77MB / 15.3MB,  547kB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:  58%|█████▊    | 8.91MB / 15.3MB            [A[AProcessing Files (0 / 1)      :  58%|█████▊    | 8.91MB / 15.3MB,  843kB/s  
+New Data Upload               :  58%|█████▊    | 8.91MB / 15.3MB,  843kB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:  72%|███████▏  | 11.0MB / 15.3MB            [A[AProcessing Files (0 / 1)      :  72%|███████▏  | 11.0MB / 15.3MB, 1.04MB/s  
+New Data Upload               :  72%|███████▏  | 11.0MB / 15.3MB, 1.04MB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf:  93%|█████████▎| 14.2MB / 15.3MB            [A[AProcessing Files (0 / 1)      :  93%|█████████▎| 14.2MB / 15.3MB, 1.33MB/s  
+New Data Upload               :  93%|█████████▎| 14.2MB / 15.3MB, 1.33MB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 15.3MB / 15.3MB, 1.42MB/s  
+New Data Upload               : 100%|█████████▉| 15.3MB / 15.3MB, 1.42MB/s  [A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|█████████▉| 15.3MB / 15.3MB            [A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|██████████| 15.3MB / 15.3MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 15.3MB / 15.3MB, 1.33MB/s  
+New Data Upload               : 100%|██████████| 15.3MB / 15.3MB, 1.33MB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|██████████| 15.3MB / 15.3MB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...89631ae0/adc189631ae0.pdf: 100%|██████████| 15.3MB / 15.3MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 15.3MB / 15.3MB, 1.31MB/s  
+New Data Upload               : 100%|██████████| 15.3MB / 15.3MB, 1.31MB/s  
+Validating                    : ██████████| 100%            
+  ...89631ae0/adc189631ae0.pdf: 100%|██████████| 15.3MB / 15.3MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 44.5kB / 44.5kB, 4.38kB/s  
+New Data Upload               : 100%|██████████| 44.5kB / 44.5kB, 4.38kB/s  [A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 44.5kB / 44.5kB, 4.14kB/s  
+New Data Upload               : 100%|██████████| 44.5kB / 44.5kB, 4.14kB/s  
+Validating                    : ██████████| 100%            
+  ...89631ae0/adc189631ae0.jpg: 100%|██████████| 44.5kB / 44.5kB            
+published adc189631ae0 Kashful Ghita Amma ،.کشف الغطاءعماتفوہ بہ بعض ابناء المتعہ.
+OK    kashful-ghita-amma-.-. | Kashful Ghita Amma ،.کشف الغطاءعماتفوہ بہ بعض ابناء المتعہ.
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...1021814f/a7121021814f.pdf:   1%|          |  173kB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf:   1%|          |  173kB / 17.0MB            [A[AProcessing Files (0 / 1)      :   1%|          |  173kB / 17.0MB,   ???B/s  
+
+  ...1021814f/a7121021814f.pdf:   1%|          |  173kB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf:   1%|          |  173kB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf:   1%|          |  173kB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf:   4%|▍         |  698kB / 17.0MB            [A[AProcessing Files (0 / 1)      :   4%|▍         |  698kB / 17.0MB, 68.1kB/s  
+New Data Upload               :   3%|▎         |  525kB / 16.9MB, 51.6kB/s  [A
+
+  ...1021814f/a7121021814f.pdf:   4%|▍         |  698kB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf:   7%|▋         | 1.22MB / 17.0MB            [A[AProcessing Files (0 / 1)      :   7%|▋         | 1.22MB / 17.0MB,  118kB/s  
+New Data Upload               :   6%|▌         | 1.05MB / 16.9MB,  102kB/s  [A
+
+  ...1021814f/a7121021814f.pdf:  26%|██▌       | 4.37MB / 17.0MB            [A[AProcessing Files (0 / 1)      :  26%|██▌       | 4.37MB / 17.0MB,  424kB/s  
+New Data Upload               :  25%|██▍       | 4.20MB / 16.9MB,  407kB/s  [A
+
+  ...1021814f/a7121021814f.pdf:  35%|███▍      | 5.95MB / 17.0MB            [A[AProcessing Files (0 / 1)      :  35%|███▍      | 5.95MB / 17.0MB,  572kB/s  
+New Data Upload               :  34%|███▍      | 5.78MB / 16.9MB,  556kB/s  [A
+
+  ...1021814f/a7121021814f.pdf:  57%|█████▋    | 9.62MB / 17.0MB            [A[AProcessing Files (0 / 1)      :  57%|█████▋    | 9.62MB / 17.0MB,  923kB/s  
+New Data Upload               :  56%|█████▌    | 9.45MB / 16.9MB,  907kB/s  [A
+
+  ...1021814f/a7121021814f.pdf:  94%|█████████▎| 15.9MB / 17.0MB            [A[AProcessing Files (0 / 1)      :  94%|█████████▎| 15.9MB / 17.0MB, 1.52MB/s  
+New Data Upload               :  93%|█████████▎| 15.8MB / 16.9MB, 1.51MB/s  [A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 17.0MB / 17.0MB, 1.61MB/s  
+New Data Upload               : 100%|█████████▉| 16.9MB / 16.9MB, 1.60MB/s  [A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|█████████▉| 17.0MB / 17.0MB            [A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|██████████| 17.0MB / 17.0MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 17.0MB / 17.0MB, 1.52MB/s  
+New Data Upload               : 100%|██████████| 16.9MB / 16.9MB, 1.51MB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|██████████| 17.0MB / 17.0MB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.pdf: 100%|██████████| 17.0MB / 17.0MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 17.0MB / 17.0MB, 1.49MB/s  
+New Data Upload               : 100%|██████████| 16.9MB / 16.9MB, 1.48MB/s  
+Validating                    : ██████████| 100%            
+  ...1021814f/a7121021814f.pdf: 100%|██████████| 17.0MB / 17.0MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 43.7kB / 43.7kB,   ???B/s  
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 43.7kB / 43.7kB, 4.18kB/s  
+New Data Upload               : |          |  0.00B /  0.00B,  0.00B/s  
+Validating                    : ██████████| 100%            
+  ...1021814f/a7121021814f.jpg: 100%|██████████| 43.7kB / 43.7kB            
+published a7121021814f Eid E Mubahela By Manzar Aeliya Urdu
+OK    eid-e-mubahela-by-manzar-aeliya | Eid E Mubahela By Manzar Aeliya Urdu
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...3c080570/ac093c080570.pdf:   3%|▎         |  579kB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf:   3%|▎         |  579kB / 17.4MB            [A[AProcessing Files (0 / 1)      :   3%|▎         |  579kB / 17.4MB, 56.6kB/s  
+New Data Upload               :   3%|▎         |  579kB / 17.4MB, 56.6kB/s  [A
+
+  ...3c080570/ac093c080570.pdf:   3%|▎         |  579kB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf:   3%|▎         |  579kB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf:   3%|▎         |  579kB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf:   7%|▋         | 1.16MB / 17.4MB            [A[AProcessing Files (0 / 1)      :   7%|▋         | 1.16MB / 17.4MB,  110kB/s  
+New Data Upload               :   7%|▋         | 1.16MB / 17.4MB,  110kB/s  [A
+
+  ...3c080570/ac093c080570.pdf:  20%|█▉        | 3.47MB / 17.4MB            [A[AProcessing Files (0 / 1)      :  20%|█▉        | 3.47MB / 17.4MB,  333kB/s  
+New Data Upload               :  20%|█▉        | 3.47MB / 17.4MB,  333kB/s  [A
+
+  ...3c080570/ac093c080570.pdf:  40%|███▉      | 6.94MB / 17.4MB            [A[AProcessing Files (0 / 1)      :  40%|███▉      | 6.94MB / 17.4MB,  664kB/s  
+New Data Upload               :  40%|███▉      | 6.94MB / 17.4MB,  664kB/s  [A
+
+  ...3c080570/ac093c080570.pdf:  50%|████▉     | 8.68MB / 17.4MB            [A[AProcessing Files (0 / 1)      :  50%|████▉     | 8.68MB / 17.4MB,  824kB/s  
+New Data Upload               :  50%|████▉     | 8.68MB / 17.4MB,  824kB/s  [A
+
+  ...3c080570/ac093c080570.pdf:  70%|██████▉   | 12.1MB / 17.4MB            [A[AProcessing Files (0 / 1)      :  70%|██████▉   | 12.1MB / 17.4MB, 1.15MB/s  
+New Data Upload               :  70%|██████▉   | 12.1MB / 17.4MB, 1.15MB/s  [A
+
+  ...3c080570/ac093c080570.pdf:  80%|███████▉  | 13.9MB / 17.4MB            [A[AProcessing Files (0 / 1)      :  80%|███████▉  | 13.9MB / 17.4MB, 1.30MB/s  
+New Data Upload               :  80%|███████▉  | 13.9MB / 17.4MB, 1.30MB/s  [A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 17.4MB / 17.4MB, 1.62MB/s  
+New Data Upload               : 100%|█████████▉| 17.4MB / 17.4MB, 1.62MB/s  [A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|█████████▉| 17.4MB / 17.4MB            [A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|██████████| 17.4MB / 17.4MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 17.4MB / 17.4MB, 1.50MB/s  
+New Data Upload               : 100%|██████████| 17.4MB / 17.4MB, 1.50MB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|██████████| 17.4MB / 17.4MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...3c080570/ac093c080570.pdf: 100%|██████████| 17.4MB / 17.4MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 17.4MB / 17.4MB, 1.49MB/s  
+New Data Upload               : 100%|██████████| 17.4MB / 17.4MB, 1.49MB/s  
+Validating                    : ██████████| 100%            
+  ...3c080570/ac093c080570.pdf: 100%|██████████| 17.4MB / 17.4MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 52.1kB / 52.1kB, 5.13kB/s  
+New Data Upload               : 100%|██████████| 52.1kB / 52.1kB, 5.13kB/s  [A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 52.1kB / 52.1kB, 4.83kB/s  
+New Data Upload               : 100%|██████████| 52.1kB / 52.1kB, 4.83kB/s  
+Validating                    : ██████████| 100%            
+  ...3c080570/ac093c080570.jpg: 100%|██████████| 52.1kB / 52.1kB            
+published ac093c080570 Book: Mujhe Hai Hukum E Azan by Abu Abdullah
+OK    mujhe-hai-hukum-e-azan-2024-abu-abdullah | Book: Mujhe Hai Hukum E Azan by Abu Abdullah
+LIMIT reached (8 published this run)
+published 8 of 36 (11 skipped)
