@@ -1,4 +1,13 @@
 {
- "paths": [],
- "_why": "books/aad65a9d3495.pdf and .jpg were deleted on 1 Jan 2027 (row aad65a9d3495, the Barelvi risala). Empty now; a path added here is the only thing this ever deletes."
+ "paths": [
+  "books/ia_7d44144033.pdf",
+  "books/ia_7d44144033.jpg",
+  "books/mab_9f69480b5a.pdf",
+  "books/mab_9f69480b5a.jpg",
+  "books/ia_ecf549388d.pdf",
+  "books/ia_ecf549388d.jpg",
+  "books/mab_49d0f3c353.pdf",
+  "books/mab_49d0f3c353.jpg"
+ ],
+ "_why": "the four content-rule rejects main named on 1 Jan 2027 (Mujaddidi, Barelvi, Qadri imprints). Only these paths."
 }
