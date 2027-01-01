@@ -26,7 +26,10 @@ def main():
     logpath = os.path.join(HERE, 'publish_ids_log.json')
     log = json.load(open(logpath)) if os.path.exists(logpath) else []
     done = 0; skipped = []
+    limit = int(os.environ.get('LIMIT', '0') or 0)
     for ident in ids:
+        if limit and done >= limit:
+            print('LIMIT reached (%d published this run)' % done); break
         b = ingest.get('https://archive.org/metadata/%s' % ident)
         if not b:
             print('MISS  %s (no metadata)' % ident); skipped.append(ident); continue

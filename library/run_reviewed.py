@@ -23,7 +23,10 @@ ids = [l.strip() for l in open(ids_path, encoding='utf-8').read().splitlines()
 batch = int(cfg.get('batch', 8))
 os.environ['DRY_RUN'] = '1' if cfg.get('dry_run', True) else '0'
 os.environ['MAX_MB'] = str(cfg.get('max_mb', 200))
-os.environ['IDS'] = ' '.join(ids[:batch])
+# All ids go in; LIMIT caps how many actually publish. Slicing the list here would keep
+# re-reading the same first ids once they are live, and each run would stop at the same place.
+os.environ['IDS'] = ' '.join(ids)
+os.environ['LIMIT'] = str(batch)
 print('reviewed publish: run %s, %d id(s) staged, batch %d, dry_run=%s, max_mb=%s'
       % (cfg.get('run', 1), len(ids), batch, os.environ['DRY_RUN'], os.environ['MAX_MB']))
 sys.path.insert(0, HERE)
