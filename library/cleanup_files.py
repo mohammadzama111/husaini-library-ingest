@@ -24,7 +24,10 @@ for p in paths:
         api.delete_file(path_in_repo=p, repo_id=REPO, repo_type='dataset')
         print('deleted', p)
     except Exception as e:
+        msg = str(e)[:160]
+        if '404' in msg or 'not found' in msg.lower() or 'RepositoryNotFound' in type(e).__name__:
+            print('already gone', p); continue   # a re-run must not fail the job
         bad += 1
-        print('could not delete', p, type(e).__name__, str(e)[:120])
+        print('could not delete', p, type(e).__name__, msg)
 print('cleanup: %d deleted, %d failed' % (len(paths) - bad, bad))
 sys.exit(0 if not bad else 1)

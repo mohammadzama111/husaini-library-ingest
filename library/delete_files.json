@@ -1,4 +1,4 @@
 {
- "paths": ["books/aad65a9d3495.pdf", "books/aad65a9d3495.jpg"],
- "_why": "row aad65a9d3495 is a Barelvi risala (Ahmad Raza Khan) that reached the shelf on 1 Jan 2027 because the deny list had only the Latin 'barelvi'. main allowed deleting these two files and nothing else."
+ "paths": [],
+ "_why": "books/aad65a9d3495.pdf and .jpg were deleted on 1 Jan 2027 (row aad65a9d3495, the Barelvi risala). Empty now; a path added here is the only thing this ever deletes."
 }
