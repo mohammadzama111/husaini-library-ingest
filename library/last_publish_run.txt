@@ -1,0 +1,117 @@
+reviewed publish: run 2, 2 id(s) staged, batch 2, dry_run=0, max_mb=200
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...e5445216/a297e5445216.pdf:  58%|█████▊    | 1.22MB / 2.10MB            [A[A
+
+  ...e5445216/a297e5445216.pdf:  58%|█████▊    | 1.22MB / 2.10MB            [A[AProcessing Files (0 / 1)      :  58%|█████▊    | 1.22MB / 2.10MB,   ???B/s  
+New Data Upload               :  58%|█████▊    | 1.22MB / 2.10MB,   ???B/s  [A
+
+  ...e5445216/a297e5445216.pdf: 100%|█████████▉| 2.10MB / 2.10MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 2.10MB / 2.10MB,  207kB/s  
+New Data Upload               : 100%|█████████▉| 2.10MB / 2.10MB,  207kB/s  [A
+
+  ...e5445216/a297e5445216.pdf: 100%|█████████▉| 2.10MB / 2.10MB            [A[A
+
+  ...e5445216/a297e5445216.pdf: 100%|█████████▉| 2.10MB / 2.10MB            [A[A
+
+  ...e5445216/a297e5445216.pdf: 100%|██████████| 2.10MB / 2.10MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 2.10MB / 2.10MB,  201kB/s  
+New Data Upload               : 100%|██████████| 2.10MB / 2.10MB,  201kB/s  [A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...e5445216/a297e5445216.pdf: 100%|██████████| 2.10MB / 2.10MB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 2.10MB / 2.10MB,  201kB/s  
+New Data Upload               : 100%|██████████| 2.10MB / 2.10MB,  201kB/s  
+Validating                    : ██████████| 100%            
+  ...e5445216/a297e5445216.pdf: 100%|██████████| 2.10MB / 2.10MB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            [A[A
+
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 37.3kB / 37.3kB,   ???B/s  
+New Data Upload               : 100%|██████████| 37.3kB / 37.3kB,   ???B/s  [A
+
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            [A[A
+
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 37.3kB / 37.3kB, 3.61kB/s  
+New Data Upload               : 100%|██████████| 37.3kB / 37.3kB, 3.61kB/s  
+Validating                    : ██████████| 100%            
+  ...e5445216/a297e5445216.jpg: 100%|██████████| 37.3kB / 37.3kB            
+published a297e5445216 Ziyarat E Madina Munawwara
+OK    ziyarat-e-madina-munawwara | Ziyarat E Madina Munawwara
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  520kB /  520kB,   ???B/s  
+New Data Upload               : 100%|██████████|  520kB /  520kB,   ???B/s  [A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[A
+
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  520kB /  520kB, 50.1kB/s  
+New Data Upload               : 100%|██████████|  520kB /  520kB, 50.1kB/s  
+Validating                    : ██████████| 100%            
+  ...6506d50f/a9eb6506d50f.pdf: 100%|██████████|  520kB /  520kB            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            [A[A
+
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 28.0kB / 28.0kB,   ???B/s  
+New Data Upload               : 100%|██████████| 28.0kB / 28.0kB,   ???B/s  [A
+
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            [A[A
+
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 28.0kB / 28.0kB, 2.71kB/s  
+New Data Upload               : 100%|██████████| 28.0kB / 28.0kB, 2.71kB/s  
+Validating                    : ██████████| 100%            
+  ...6506d50f/a9eb6506d50f.jpg: 100%|██████████| 28.0kB / 28.0kB            
+published a9eb6506d50f Ya Ali Madad By Anwar Ali Najafi Taha Alvi
+OK    ya-ali-madad-by-anwar-ali-najafi-taha-alvi_202502 | Ya Ali Madad By Anwar Ali Najafi Taha Alvi
+published 2 of 2 (0 skipped)
