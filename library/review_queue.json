@@ -277,7 +277,9 @@
   "creator": null,
   "why": "unknown author/title",
   "file": "رسالہ تعزیہ داری حامدیہ.pdf",
-  "size": 5565482
+  "size": 5565482,
+  "decision": "rejected",
+  "decision_reason": "content rule: Ahle Sunnat imprint / no Ahlebait mention; main, 1 Jan 2027"
  },
  {
   "id": "quan-wasila-e-shifa",
@@ -629,7 +631,9 @@
   "creator": null,
   "why": "unknown author/title",
   "file": "رسالہ تعزیہ داری ضياء السنة.pdf",
-  "size": 7235860
+  "size": 7235860,
+  "decision": "rejected",
+  "decision_reason": "content rule: Ahle Sunnat imprint / no Ahlebait mention; main, 1 Jan 2027"
  },
  {
   "id": "ahle-bait-se-poch-kitne-azeem-hain-siddique",
@@ -1237,7 +1241,9 @@
   "creator": null,
   "why": "unknown author/title",
   "file": "رسالہ تعزیہ داری رضا اکیڈمی.pdf",
-  "size": 3231010
+  "size": 3231010,
+  "decision": "rejected",
+  "decision_reason": "content rule: Ahle Sunnat imprint / no Ahlebait mention; main, 1 Jan 2027"
  },
  {
   "id": "20250415_20250415_1137",
