@@ -43,6 +43,10 @@ def main():
         if not f:
             print('NOPDF %s | %s' % (ident, title)); skipped.append(ident); continue
         rec = {'id': ident, 'title': title, 'creator': creator, 'why': 'reviewed, explicit', 'file': f['name'], 'size': int(f.get('size', 0) or 0)}
+        max_mb = int(os.environ.get('MAX_MB', '120'))
+        if rec['size'] > max_mb * 1024 * 1024:
+            print('TOOBIG %s | %s | %d MB > %d MB' % (ident, title, rec['size'] // 1048576, max_mb))
+            skipped.append(ident); continue
         if dry:
             print('WOULD %s | %s | %s | %s bytes' % (ident, title, f['name'], rec['size'])); continue
         ok = publish.publish(rec, f)

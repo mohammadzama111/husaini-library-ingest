@@ -32,10 +32,13 @@ def publish(rec, f):
         api = HfApi(token=os.environ['HF_TOKEN'])
         api.upload_file(path_or_fileobj=pdf, path_in_repo=f'books/{bid}.pdf', repo_id=REPO, repo_type='dataset')
         api.upload_file(path_or_fileobj=f'{work}/{bid}.jpg', path_in_repo=f'books/{bid}.jpg', repo_id=REPO, repo_type='dataset')
-        title = re.sub(r'\.pdf$', '', name, flags=re.I).strip() or rec['title']
+        # The row's title is the book's own name from the source record, not the file name: the
+        # file name is "Mujhe_hai_Hukum_e_Azan_2024_AbuAbdullah.pdf" and a reader should never see
+        # that. The file name is only the fallback when the record carries no title.
+        title = (rec.get('title') or '').strip() or re.sub(r'\.pdf$', '', name, flags=re.I).strip()
         # The source *page*, not just the site: a row that records only a domain cannot be
         # checked against what it came from later, and 1,490 rows arrived that way.
-        row = {'id': bid, 'title': title, 'author': '', 'file_name': name, 'file_type': 'application/pdf', 'file_size': size,
+        row = {'id': bid, 'title': title, 'author': (rec.get('creator') or '').strip(), 'file_name': name, 'file_type': 'application/pdf', 'file_size': size,
                'uploaded_by': 'husaini_library', 'downloads': 0, 'cover_color': '#4c8c6a',
                'file_url': f'https://huggingface.co/datasets/{REPO}/resolve/main/books/{bid}.pdf', 'storage_path': f'books/{bid}.pdf',
                'category': category(title), 'description': 'EN: ' + rec['title'] + ' (source: https://archive.org/details/' + ident + ')'}

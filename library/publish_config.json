@@ -1,0 +1,7 @@
+{
+ "dry_run": true,
+ "batch": 2,
+ "max_mb": 200,
+ "run": 1,
+ "_note": "dry_run true = only report what it would publish. Set false to publish. batch = how many ids per run. run = just a counter to re-trigger the workflow."
+}
