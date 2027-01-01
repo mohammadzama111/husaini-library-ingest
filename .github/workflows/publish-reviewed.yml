@@ -25,11 +25,11 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           INGEST_KEY: ${{ secrets.INGEST_KEY }}
-        run: python3 -u library/run_reviewed.py
+        run: python3 -u library/run_reviewed.py 2>&1 | tee library/last_publish_run.txt
       - name: Keep the publish log
         if: always()
         run: |
           git config user.name "publish-reviewed"
           git config user.email "runner@users.noreply.github.com"
-          git add library/publish_ids_log.json || true
+          git add library/publish_ids_log.json library/last_publish_run.txt || true
           git diff --cached --quiet || (git commit -m "reviewed publish log" && git push)
