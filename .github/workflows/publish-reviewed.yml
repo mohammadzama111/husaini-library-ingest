@@ -21,6 +21,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils && pip install -q huggingface_hub
+      - name: Delete the files a person listed
+        if: hashFiles('library/delete_files.json') != ''
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python3 -u library/cleanup_files.py
       - name: Publish the reviewed ids
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

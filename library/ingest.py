@@ -119,7 +119,22 @@ def main():
             if f and int(f['size']) > MAX_MB * 1024 * 1024: act, why = 'REVIEW', 'too big for auto'
             stats[act] += 1
             rec = {'id': ident, 'title': title, 'creator': creator, 'why': why, 'file': f and f['name'], 'size': f and int(f['size'])}
-            if act == 'REVIEW': queue.append(rec); seen_ids.add(ident)
+            if act == 'REVIEW':
+                # The search API truncates long titles; the metadata API has the whole one. On
+                # 1 Jan a Barelvi risala was queued with its title cut at 60 characters, so the
+                # words that identify it ("فاضل بریلوی") were missing from the record a person
+                # reads before deciding. Ask the metadata endpoint for the real title and creator.
+                try:
+                    _b = get('https://archive.org/metadata/%s' % ident)
+                    _md = (json.loads(_b).get('metadata') or {}) if _b else {}
+                    _t = _md.get('title'); _t = (_t[0] if isinstance(_t, list) else _t) or title
+                    _c = _md.get('creator'); _c = ', '.join(_c) if isinstance(_c, list) else (_c or creator or '')
+                    rec['title'] = _t.strip()
+                    rec['creator'] = _c.strip()
+                    rec['title_source'] = 'metadata'
+                except Exception:
+                    pass
+                queue.append(rec); seen_ids.add(ident)
             elif act == 'SKIP': log.append({**rec, 'action': 'skip'}); done_ids.add(ident)
             elif act == 'PUBLISH':
                 if published >= MAX_PUBLISH: continue
