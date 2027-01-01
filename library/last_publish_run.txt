@@ -1,516 +1,14 @@
-reviewed publish: run 3, 37 id(s) staged, batch 12, dry_run=0, max_mb=200
+reviewed publish: run 4, 36 id(s) staged, batch 12, dry_run=1, max_mb=200
 DUP   ya-ali-madad-by-anwar-ali-najafi-taha-alvi_202502 | Ya Ali Madad By Anwar Ali Najafi Taha Alvi
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  586kB /  586kB,   ???B/s  
-New Data Upload               : 100%|██████████|  586kB /  586kB,   ???B/s  [A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  586kB /  586kB, 56.7kB/s  
-New Data Upload               : 100%|██████████|  586kB /  586kB, 56.7kB/s  
-Validating                    : ██████████| 100%            
-  ...c534e206/aca5c534e206.pdf: 100%|██████████|  586kB /  586kB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            [A[A
-
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 69.6kB / 69.6kB,   ???B/s  
-New Data Upload               : 100%|██████████| 69.6kB / 69.6kB,   ???B/s  [A
-
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            [A[A
-
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 69.6kB / 69.6kB, 6.76kB/s  
-New Data Upload               : 100%|██████████| 69.6kB / 69.6kB, 6.76kB/s  
-Validating                    : ██████████| 100%            
-  ...c534e206/aca5c534e206.jpg: 100%|██████████| 69.6kB / 69.6kB            
-published aca5c534e206 امام جعفر الصادق (ع) کے سیاسی نظریات
-OK    imam-jafar-on-politics | امام جعفر الصادق (ع) کے سیاسی نظریات
-Syntax Error: Couldn't find trailer dictionary
-Syntax Error: Couldn't find trailer dictionary
-Syntax Error: Couldn't read xref table
-publish failed urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini CalledProcessError
-FAIL  urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini | Urdu 1000 Aayat Imam Ali Ki Shan Me ایک ہزار آیات علی علیہ السلام کی شان میں # By Syed Hashim Bahraini
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...8ae600f7/a1478ae600f7.pdf:  26%|██▌       |  527kB / 2.02MB            [A[A
-
-  ...8ae600f7/a1478ae600f7.pdf:  26%|██▌       |  527kB / 2.02MB            [A[AProcessing Files (0 / 1)      :  26%|██▌       |  527kB / 2.02MB,   ???B/s  
-New Data Upload               :  26%|██▌       |  527kB / 2.02MB,   ???B/s  [A
-
-  ...8ae600f7/a1478ae600f7.pdf: 100%|█████████▉| 2.02MB / 2.02MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 2.02MB / 2.02MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 2.02MB / 2.02MB,   ???B/s  [A
-
-  ...8ae600f7/a1478ae600f7.pdf: 100%|█████████▉| 2.02MB / 2.02MB            [A[A
-
-  ...8ae600f7/a1478ae600f7.pdf: 100%|██████████| 2.02MB / 2.02MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 2.02MB / 2.02MB,  197kB/s  
-New Data Upload               : 100%|██████████| 2.02MB / 2.02MB,  197kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...8ae600f7/a1478ae600f7.pdf: 100%|██████████| 2.02MB / 2.02MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 2.02MB / 2.02MB,  195kB/s  
-New Data Upload               : 100%|██████████| 2.02MB / 2.02MB,  195kB/s  
-Validating                    : ██████████| 100%            
-  ...8ae600f7/a1478ae600f7.pdf: 100%|██████████| 2.02MB / 2.02MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            [A[A
-
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 52.7kB / 52.7kB,   ???B/s  
-New Data Upload               : 100%|██████████| 52.7kB / 52.7kB,   ???B/s  [A
-
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            [A[A
-
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            [A[A
-
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 52.7kB / 52.7kB, 5.12kB/s  
-New Data Upload               : 100%|██████████| 52.7kB / 52.7kB, 5.12kB/s  
-Validating                    : ██████████| 100%            
-  ...8ae600f7/a1478ae600f7.jpg: 100%|██████████| 52.7kB / 52.7kB            
-published a1478ae600f7 مولانا زین العابدین کی 1985ء میں عقائد پر ایک تحریر -- Maulana Zainul Abideen's 1985 write-up on creeds
-OK    maulana-zainul-abideen | مولانا زین العابدین کی 1985ء میں عقائد پر ایک تحریر -- Maulana Zainul Abideen's 1985 write-up on creeds
+DUP   imam-jafar-on-politics | امام جعفر الصادق (ع) کے سیاسی نظریات
+WOULD urdu-1000-aayat-imam-ali-ki-shan-me-by-syed-hashim-bahraini | Urdu 1000 Aayat Imam Ali Ki Shan Me ایک ہزار آیات علی علیہ السلام کی شان میں # By Syed Hashim Bahraini | Urdu- 1000 Aayat Imam Ali ki shan me ایک ہزار آیات علی علیہ السلام کی شان میں #- by Syed Hashim Bahraini.pdf | 886616 bytes
+DUP   maulana-zainul-abideen | مولانا زین العابدین کی 1985ء میں عقائد پر ایک تحریر -- Maulana Zainul Abideen's 1985 write-up on creeds
 DUP   ziyarat-e-madina-munawwara | Ziyarat E Madina Munawwara
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...0046542e/a7100046542e.pdf:  45%|████▍     | 1.18MB / 2.62MB            [A[A
-
-  ...0046542e/a7100046542e.pdf:  45%|████▍     | 1.18MB / 2.62MB            [A[AProcessing Files (0 / 1)      :  45%|████▍     | 1.18MB / 2.62MB,   ???B/s  
-New Data Upload               :  45%|████▍     | 1.18MB / 2.62MB,   ???B/s  [A
-
-  ...0046542e/a7100046542e.pdf: 100%|█████████▉| 2.62MB / 2.62MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 2.62MB / 2.62MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 2.62MB / 2.62MB,   ???B/s  [A
-
-  ...0046542e/a7100046542e.pdf: 100%|█████████▉| 2.62MB / 2.62MB            [A[A
-
-  ...0046542e/a7100046542e.pdf: 100%|██████████| 2.62MB / 2.62MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 2.62MB / 2.62MB,  256kB/s  
-New Data Upload               : 100%|██████████| 2.62MB / 2.62MB,  256kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...0046542e/a7100046542e.pdf: 100%|██████████| 2.62MB / 2.62MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 2.62MB / 2.62MB,  253kB/s  
-New Data Upload               : 100%|██████████| 2.62MB / 2.62MB,  253kB/s  
-Validating                    : ██████████| 100%            
-  ...0046542e/a7100046542e.pdf: 100%|██████████| 2.62MB / 2.62MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            [A[A
-
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 8.43kB / 8.43kB,   ???B/s  
-New Data Upload               : 100%|██████████| 8.43kB / 8.43kB,   ???B/s  [A
-
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            [A[A
-
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 8.43kB / 8.43kB,   823B/s  
-New Data Upload               : 100%|██████████| 8.43kB / 8.43kB,   823B/s  
-Validating                    : ██████████| 100%            
-  ...0046542e/a7100046542e.jpg: 100%|██████████| 8.43kB / 8.43kB            
-published a7100046542e سیدزادی اور غیرسید کا نکاح
-OK    sayyidzadi | سیدزادی اور غیرسید کا نکاح
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|█████████▉| 4.03MB / 4.03MB            [A[A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|█████████▉| 4.03MB / 4.03MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 4.03MB / 4.03MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 4.03MB / 4.03MB,   ???B/s  [A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|█████████▉| 4.03MB / 4.03MB            [A[A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|█████████▉| 4.03MB / 4.03MB            [A[A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|██████████| 4.03MB / 4.03MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 4.03MB / 4.03MB,  390kB/s  
-New Data Upload               : 100%|██████████| 4.03MB / 4.03MB,  390kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|██████████| 4.03MB / 4.03MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 4.03MB / 4.03MB,  388kB/s  
-New Data Upload               : 100%|██████████| 4.03MB / 4.03MB,  388kB/s  
-Validating                    : ██████████| 100%            
-  ...f0d17c94/a2eaf0d17c94.pdf: 100%|██████████| 4.03MB / 4.03MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 40.2kB / 40.2kB,   ???B/s  
-New Data Upload               : 100%|██████████| 40.2kB / 40.2kB,   ???B/s  [A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[A
-
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 40.2kB / 40.2kB, 3.90kB/s  
-New Data Upload               : 100%|██████████| 40.2kB / 40.2kB, 3.90kB/s  
-Validating                    : ██████████| 100%            
-  ...f0d17c94/a2eaf0d17c94.jpg: 100%|██████████| 40.2kB / 40.2kB            
-published a2eaf0d17c94 Hazraat Feroz Abu Lulu Zindagi Nama
-OK    hazraat-feroz-abu-lulu-zindagi-nama | Hazraat Feroz Abu Lulu Zindagi Nama
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...0ce056b2/a4b40ce056b2.pdf:  21%|██        | 1.05MB / 4.98MB            [A[A
-
-  ...0ce056b2/a4b40ce056b2.pdf:  21%|██        | 1.05MB / 4.98MB            [A[AProcessing Files (0 / 1)      :  21%|██        | 1.05MB / 4.98MB,   ???B/s  
-New Data Upload               :  21%|██        | 1.05MB / 4.98MB,   ???B/s  [A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|█████████▉| 4.98MB / 4.98MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 4.98MB / 4.98MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 4.98MB / 4.98MB,   ???B/s  [A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|█████████▉| 4.98MB / 4.98MB            [A[A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|█████████▉| 4.98MB / 4.98MB            [A[A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|██████████| 4.98MB / 4.98MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 4.98MB / 4.98MB,  480kB/s  
-New Data Upload               : 100%|██████████| 4.98MB / 4.98MB,  480kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|██████████| 4.98MB / 4.98MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[A
-
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|██████████| 4.98MB / 4.98MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 4.98MB / 4.98MB,  473kB/s  
-New Data Upload               : 100%|██████████| 4.98MB / 4.98MB,  473kB/s  
-Validating                    : ██████████| 100%            
-  ...0ce056b2/a4b40ce056b2.pdf: 100%|██████████| 4.98MB / 4.98MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...0ce056b2/a4b40ce056b2.jpg: 100%|██████████| 37.4kB / 37.4kB            [A[A
-
-  ...0ce056b2/a4b40ce056b2.jpg: 100%|██████████| 37.4kB / 37.4kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 37.4kB / 37.4kB,   ???B/s  
-New Data Upload               : 100%|██████████| 37.4kB / 37.4kB,   ???B/s  [A
-
-  ...0ce056b2/a4b40ce056b2.jpg: 100%|██████████| 37.4kB / 37.4kB            [A[A
-
-  ...0ce056b2/a4b40ce056b2.jpg: 100%|██████████| 37.4kB / 37.4kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 37.4kB / 37.4kB, 3.67kB/s  
-New Data Upload               : 100%|██████████| 37.4kB / 37.4kB, 3.67kB/s  
-Validating                    : ██████████| 100%            
-  ...0ce056b2/a4b40ce056b2.jpg: 100%|██████████| 37.4kB / 37.4kB            
-published a4b40ce056b2 Analysis Of Ayauttallah Khoei Views On Alteration In Quran
-OK    analysis-of-ayauttallah-khoei-views-on-alteration-in-quran | Analysis Of Ayauttallah Khoei Views On Alteration In Quran
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 5.57MB / 5.57MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 5.57MB / 5.57MB,   ???B/s  [A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|█████████▉| 5.57MB / 5.57MB            [A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|██████████| 5.57MB / 5.57MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 5.57MB / 5.57MB,  528kB/s  
-New Data Upload               : 100%|██████████| 5.57MB / 5.57MB,  528kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...5a9d3495/aad65a9d3495.pdf: 100%|██████████| 5.57MB / 5.57MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 5.57MB / 5.57MB,  526kB/s  
-New Data Upload               : 100%|██████████| 5.57MB / 5.57MB,  526kB/s  
-Validating                    : ██████████| 100%            
-  ...5a9d3495/aad65a9d3495.pdf: 100%|██████████| 5.57MB / 5.57MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            [A[A
-
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 22.6kB / 22.6kB,   ???B/s  
-New Data Upload               : 100%|██████████| 22.6kB / 22.6kB,   ???B/s  [A
-
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            [A[A
-
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 22.6kB / 22.6kB, 2.20kB/s  
-New Data Upload               : 100%|██████████| 22.6kB / 22.6kB, 2.20kB/s  
-Validating                    : ██████████| 100%            
-  ...5a9d3495/aad65a9d3495.jpg: 100%|██████████| 22.6kB / 22.6kB            
-published aad65a9d3495 ہندوستان میں تعزیہ داری اور بیان شہادت کے احکام سے متعلق بلند پایہ فوائد رسالہ تعزیہ داری أعالى الإفادة في تعزیۃالهند وبيان الشهادة اعلیٰ حضرت مولانا شاہ احمد رضا خاں فاضل بریلوی قدس سرہ مکتبہ حامدیہ گنج بخش روڈ لاہور
-OK    20250410_20250410_1147 | ہندوستان میں تعزیہ داری اور بیان شہادت کے احکام سے متعلق بلند پایہ فوائد رسالہ تعزیہ داری أعالى الإفادة في تعزیۃالهند وبيان الشهادة اعلیٰ حضرت مولانا شاہ احمد رضا خاں فاضل بریلوی قدس سرہ مکتبہ حامدیہ گنج بخش روڈ لاہور
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 5.76MB / 5.76MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 5.76MB / 5.76MB,   ???B/s  [A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|█████████▉| 5.76MB / 5.76MB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|██████████| 5.76MB / 5.76MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 5.76MB / 5.76MB,  547kB/s  
-New Data Upload               : 100%|██████████| 5.76MB / 5.76MB,  547kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|██████████| 5.76MB / 5.76MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 5.76MB / 5.76MB,  543kB/s  
-New Data Upload               : 100%|██████████| 5.76MB / 5.76MB,  543kB/s  
-Validating                    : ██████████| 100%            
-  ...33ddc43d/ac2733ddc43d.pdf: 100%|██████████| 5.76MB / 5.76MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 37.2kB / 37.2kB,   ???B/s  
-New Data Upload               : 100%|██████████| 37.2kB / 37.2kB,   ???B/s  [A
-
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            [A[A
-
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 37.2kB / 37.2kB, 3.62kB/s  
-New Data Upload               : 100%|██████████| 37.2kB / 37.2kB, 3.62kB/s  
-Validating                    : ██████████| 100%            
-  ...33ddc43d/ac2733ddc43d.jpg: 100%|██████████| 37.2kB / 37.2kB            
-published ac2733ddc43d Nahjul-haya
-OK    nahajul-haya-jild-1 | Nahjul-haya
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...89f91559/a10a89f91559.pdf: 100%|██████████| 7.36MB / 7.36MB            [A[A
-
-  ...89f91559/a10a89f91559.pdf: 100%|██████████| 7.36MB / 7.36MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 7.36MB / 7.36MB,   ???B/s  
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...89f91559/a10a89f91559.pdf: 100%|██████████| 7.36MB / 7.36MB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...89f91559/a10a89f91559.pdf: 100%|██████████| 7.36MB / 7.36MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 7.36MB / 7.36MB,  723kB/s  
-New Data Upload               : |          |  0.00B /  0.00B,  0.00B/s  
-Validating                    : ██████████| 100%            
-  ...89f91559/a10a89f91559.pdf: 100%|██████████| 7.36MB / 7.36MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...89f91559/a10a89f91559.jpg: 100%|██████████| 32.6kB / 32.6kB            [A[A
-
-  ...89f91559/a10a89f91559.jpg: 100%|██████████| 32.6kB / 32.6kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 32.6kB / 32.6kB,   ???B/s  
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...89f91559/a10a89f91559.jpg: 100%|██████████| 32.6kB / 32.6kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...89f91559/a10a89f91559.jpg: 100%|██████████| 32.6kB / 32.6kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 32.6kB / 32.6kB, 3.22kB/s  
-New Data Upload               : |          |  0.00B /  0.00B,  0.00B/s  
-Validating                    : ██████████| 100%            
-  ...89f91559/a10a89f91559.jpg: 100%|██████████| 32.6kB / 32.6kB            
-published a10a89f91559 Islami Aur Shiyee Eidain,اسلامی اور سیعی عیدیں
-OK    islami-aur-shiyee-eidain | Islami Aur Shiyee Eidain,اسلامی اور سیعی عیدیں
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[AProcessing Files (0 / 1)      : 100%|█████████▉| 7.54MB / 7.54MB,   ???B/s  
-New Data Upload               : 100%|█████████▉| 7.54MB / 7.54MB,   ???B/s  [A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|█████████▉| 7.54MB / 7.54MB            [A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|██████████| 7.54MB / 7.54MB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 7.54MB / 7.54MB,  708kB/s  
-New Data Upload               : 100%|██████████| 7.54MB / 7.54MB,  708kB/s  [A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...ad7fec61/a02ead7fec61.pdf: 100%|██████████| 7.54MB / 7.54MB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 7.54MB / 7.54MB,  706kB/s  
-New Data Upload               : 100%|██████████| 7.54MB / 7.54MB,  706kB/s  
-Validating                    : ██████████| 100%            
-  ...ad7fec61/a02ead7fec61.pdf: 100%|██████████| 7.54MB / 7.54MB            
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...ad7fec61/a02ead7fec61.jpg: 100%|██████████| 31.3kB / 31.3kB            [A[A
-
-  ...ad7fec61/a02ead7fec61.jpg: 100%|██████████| 31.3kB / 31.3kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 31.3kB / 31.3kB,   ???B/s  
-New Data Upload               : 100%|██████████| 31.3kB / 31.3kB,   ???B/s  [A
-
-  ...ad7fec61/a02ead7fec61.jpg: 100%|██████████| 31.3kB / 31.3kB            [A[A
-
-  ...ad7fec61/a02ead7fec61.jpg: 100%|██████████| 31.3kB / 31.3kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 31.3kB / 31.3kB, 3.06kB/s  
-New Data Upload               : 100%|██████████| 31.3kB / 31.3kB, 3.06kB/s  
-Validating                    : ██████████| 100%            
-  ...ad7fec61/a02ead7fec61.jpg: 100%|██████████| 31.3kB / 31.3kB            
-published a02ead7fec61 14veen Sadi Kia Aik Azeem Shakhsiyat ،چودھویں صدی کی ایک عظیم شخصیت
-OK    14veen-sadi-kia-aik-azeem-shakhsiyat | 14veen Sadi Kia Aik Azeem Shakhsiyat ،چودھویں صدی کی ایک عظیم شخصیت
-published 9 of 12 (2 skipped)
+DUP   sayyidzadi | سیدزادی اور غیرسید کا نکاح
+DUP   hazraat-feroz-abu-lulu-zindagi-nama | Hazraat Feroz Abu Lulu Zindagi Nama
+DUP   analysis-of-ayauttallah-khoei-views-on-alteration-in-quran | Analysis Of Ayauttallah Khoei Views On Alteration In Quran
+DUP   nahajul-haya-jild-1 | Nahjul-haya
+DUP   islami-aur-shiyee-eidain | Islami Aur Shiyee Eidain,اسلامی اور سیعی عیدیں
+DUP   14veen-sadi-kia-aik-azeem-shakhsiyat | 14veen Sadi Kia Aik Azeem Shakhsiyat ،چودھویں صدی کی ایک عظیم شخصیت
+WOULD iman-abi-talib-akabireen-e-ahle-sunnat-ki-nazar-main | Iman Abi Talib Akabireen E Ahle Sunnat Ki Nazar Main Urdu | Iman Abi Talib Akabireen e Ahle sunnat ki nazar main.pdf | 7869273 bytes
+published 0 of 12 (10 skipped)
