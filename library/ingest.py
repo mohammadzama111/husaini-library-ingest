@@ -68,6 +68,30 @@ def existing_titles():
         start += 1000
     return out
 
+def existing_books():
+    """Every row's title, author and file size, keyed by the normalised title.
+
+    The title alone is not proof that a staged id is already on the shelf: a different
+    book with an identical title would be skipped and nobody would see it go (main,
+    2 Jan 2027). So this returns enough to compare author and size as well, and the
+    publisher sends anything it cannot settle to library/dup_uncertain.json instead of
+    dropping it silently.
+    """
+    out, start = {}, 0
+    while True:
+        h = {'apikey': ANON, 'Range': f'{start}-{start+999}'}
+        b = get(f'{SB}/rest/v1/books?select=title,author,file_size,file_url&limit=1000&offset={start}', h)
+        if b is None: raise SystemExit('cannot read books table')
+        rows = json.loads(b)
+        for r in rows:
+            out.setdefault(norm(r.get('title') or ''), []).append({
+                'title': r.get('title') or '', 'author': r.get('author') or '',
+                'size': int(r.get('file_size') or 0), 'file_url': r.get('file_url') or ''})
+        if len(rows) < 1000: break
+        start += 1000
+    return out
+
+
 def classify(title, creator):
     s = f'{title} {creator or ""}'.lower()
     if any(d in s for d in DENY): return 'SKIP', 'deny-list'
