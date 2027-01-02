@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T12:28:16+00:00",
+ "checked_at": "2027-01-02T11:15:10+00:00",
  "sites": 11,
  "down": 0,
  "rows": [
@@ -9,7 +9,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 9.6,
+   "age_h": 8.7,
    "ok": true
   },
   {
@@ -18,7 +18,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 5.6,
+   "age_h": 8.6,
    "ok": true
   },
   {
@@ -27,7 +27,7 @@
    "status": 401,
    "state": "gated",
    "stamp_status": 200,
-   "age_h": 8.5,
+   "age_h": 31.3,
    "ok": true
   },
   {
@@ -36,7 +36,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 25.4,
+   "age_h": 48.2,
    "ok": true
   },
   {
@@ -45,7 +45,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 9.7,
+   "age_h": 3.9,
    "ok": true
   },
   {
@@ -54,7 +54,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 78.2,
+   "age_h": 101.0,
    "ok": true
   },
   {
@@ -63,7 +63,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 9.5,
+   "age_h": 3.5,
    "ok": true
   },
   {
@@ -72,7 +72,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 0.3,
+   "age_h": 5.9,
    "ok": true
   },
   {
@@ -90,7 +90,7 @@
    "status": 200,
    "state": "ok",
    "stamp_status": 200,
-   "age_h": 195.7,
+   "age_h": 20.4,
    "ok": true
   },
   {

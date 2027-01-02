@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T12:28:20+00:00",
+ "checked_at": "2027-01-02T11:15:17+00:00",
  "feeds": 9,
  "problems": 0,
  "rows": [
@@ -72,23 +72,23 @@
   {
    "feed": "https://zamacity.vercel.app/apk/version.json",
    "feed_status": 200,
-   "version": "0.2.28-armv7",
-   "feed_sha": "37e5d46894eb6848",
-   "size": 160461897,
+   "version": "0.2.31",
+   "feed_sha": "4b982274755bbfed",
+   "size": 120529609,
    "apk_status": 200,
-   "apk_sha": "37e5d46894eb6848",
-   "apk_size": 160461897,
+   "apk_sha": "4b982274755bbfed",
+   "apk_size": 120529609,
    "state": "match"
   },
   {
    "feed": "https://zama-share.vercel.app/app/version.json",
    "feed_status": 200,
-   "version": "0.7.4",
-   "feed_sha": "5a6d83644e4421e0",
-   "size": 27492738,
+   "version": "0.8.1",
+   "feed_sha": "68e6e9e8bd171ebc",
+   "size": 27852927,
    "apk_status": 200,
-   "apk_sha": "5a6d83644e4421e0",
-   "apk_size": 27492738,
+   "apk_sha": "68e6e9e8bd171ebc",
+   "apk_size": 27852927,
    "state": "match"
   },
   {
